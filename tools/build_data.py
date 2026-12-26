@@ -54,6 +54,9 @@ def main():
         r = repos.get(name)
         if not r:
             continue
+        if name in CAT.get("forkOf", {}):  # copies that GitHub does not mark as forks
+            up = CAT["forkOf"][name]
+            r["parent"] = {"nameWithOwner": up, "url": "https://github.com/" + up}
         images = []
         paths = readme_images(r)
         for i, tail in enumerate(CAT["images"].get(name, [])):

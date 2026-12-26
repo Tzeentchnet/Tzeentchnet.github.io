@@ -6,9 +6,10 @@
   {"id":"recomp","label":"Recomps","unit":"Recomp"},
   {"id":"tool","label":"Modding & tools","unit":"Tool"}
  ],
+ "forkOf": {"N3-Ninety-Nine-Nights-Recomp":"WK2D/N3-Ninety-Nine-Nights-Recomp","DisneyPrincess-PS2Recomp":"ran-j/PS2Recomp"},
  "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","KillzoneLiberation-Recomp","CrimsonSkies-Blender","BruteForce","UnrealTail"],
  "projects": {
-  "recomp": ["KillzoneRecomp-Extended","KillzoneLiberation-Recomp","KillzoneMercenary-Recomp","BruteForce","g-police-recomp","MetalGearAcid-Recomp","MetalGearAcid2-Recomp","MGSPortableOps","BFBC2-Recomp","Macross-VFX2-Recomp","SDF_Macross","DisneyPrincess-Recomp","StrawberryRE","Starflight","metal-slug-apple-silicon","metal-slug-x-apple-silicon","FastDOOM-IRIX","AC-Xi-Windows-Native-Recompilation","BloodWake-AppleSilicon","MechAssault2-AppleSilicon","GRFS-AppleSilicon","psp-recomp","vitarecomp"],
+  "recomp": ["KillzoneRecomp-Extended","KillzoneLiberation-Recomp","KillzoneMercenary-Recomp","BruteForce","g-police-recomp","MetalGearAcid-Recomp","MetalGearAcid2-Recomp","MGSPortableOps","BFBC2-Recomp","N3-Ninety-Nine-Nights-Recomp","Macross-VFX2-Recomp","SDF_Macross","DisneyPrincess-Recomp","DisneyPrincess-PS2Recomp","StrawberryRE","Starflight","metal-slug-apple-silicon","metal-slug-x-apple-silicon","FastDOOM-IRIX","AC-Xi-Windows-Native-Recompilation","BloodWake-AppleSilicon","MechAssault2-AppleSilicon","GRFS-AppleSilicon","psp-recomp","vitarecomp"],
   "blender": ["BC2_Blender","Battlefield-Refractor-Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","DXHR-Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","SourceIO-Forge","STO_Blender","WowExport-Blender"],
   "unreal": ["Swash-UnrealEngine","UnrealTail","SSFog","UnrealBanana","HL2Unreal"],
   "tool": ["guerrilla_py","Haloscripts","pimp-my-gun-web"]

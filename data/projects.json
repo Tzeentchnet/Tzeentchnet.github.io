@@ -61,7 +61,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/KillzoneLiberation-Recomp",
    "language": "Python",
-   "stars": 29,
+   "stars": 30,
    "created": "2026-10-19",
    "updated": "2026-11-23",
    "release": null,
@@ -246,6 +246,31 @@
    "images": []
   },
   {
+   "id": "N3-Ninety-Nine-Nights-Recomp",
+   "type": "recomp",
+   "title": "N3: Ninety-Nine Nights",
+   "subtitle": "Xbox 360 recompilation for Windows",
+   "blurb": "Build a native Windows version of N3: Ninety-Nine Nights from your own game disc. The opening mission and saving have been played through; the full game is untested.",
+   "tags": [
+    "Xbox 360",
+    "Windows",
+    "Direct3D 12",
+    "Vulkan"
+   ],
+   "url": "https://github.com/Tzeentchnet/N3-Ninety-Nine-Nights-Recomp",
+   "language": "C++",
+   "stars": 0,
+   "created": "2026-11-02",
+   "updated": "2026-12-01",
+   "release": null,
+   "forkOf": {
+    "name": "WK2D/N3-Ninety-Nine-Nights-Recomp",
+    "url": "https://github.com/WK2D/N3-Ninety-Nine-Nights-Recomp"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
    "id": "Macross-VFX2-Recomp",
    "type": "recomp",
    "title": "Macross VF-X2",
@@ -313,6 +338,30 @@
    "updated": "2026-12-14",
    "release": null,
    "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "DisneyPrincess-PS2Recomp",
+   "type": "recomp",
+   "title": "PS2Recomp for Disney Princess",
+   "subtitle": "PS2 recompiler and runtime fork",
+   "blurb": "The PS2Recomp toolkit with added runtime, audio and graphics work for Disney Princess: Enchanted Journey. It turns PS2 programs into C++ that can be built natively.",
+   "tags": [
+    "PS2",
+    "MIPS R5900",
+    "C++"
+   ],
+   "url": "https://github.com/Tzeentchnet/DisneyPrincess-PS2Recomp",
+   "language": "C++",
+   "stars": 0,
+   "created": "2026-11-22",
+   "updated": "2026-12-14",
+   "release": null,
+   "forkOf": {
+    "name": "ran-j/PS2Recomp",
+    "url": "https://github.com/ran-j/PS2Recomp"
+   },
    "featured": null,
    "images": []
   },

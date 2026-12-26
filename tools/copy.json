@@ -869,5 +869,28 @@
   "alts": [
    "Screenshot of the Pimp My Gun web editor"
   ]
+ },
+ "N3-Ninety-Nine-Nights-Recomp": {
+  "title": "N3: Ninety-Nine Nights",
+  "subtitle": "Xbox 360 recompilation for Windows",
+  "blurb": "Build a native Windows version of N3: Ninety-Nine Nights from your own game disc. The opening mission and saving have been played through; the full game is untested.",
+  "tags": [
+   "Xbox 360",
+   "Windows",
+   "Direct3D 12",
+   "Vulkan"
+  ],
+  "alts": []
+ },
+ "DisneyPrincess-PS2Recomp": {
+  "title": "PS2Recomp for Disney Princess",
+  "subtitle": "PS2 recompiler and runtime fork",
+  "blurb": "The PS2Recomp toolkit with added runtime, audio and graphics work for Disney Princess: Enchanted Journey. It turns PS2 programs into C++ that can be built natively.",
+  "tags": [
+   "PS2",
+   "MIPS R5900",
+   "C++"
+  ],
+  "alts": []
  }
 }
