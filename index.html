@@ -68,10 +68,13 @@
     </div>
 
     <div class="strip needs-js" id="strip">
-      <canvas id="stage" tabindex="0" role="img" aria-label="Rows of hex bytes turning into a rotating low-poly 3D model. Drag, or use the left and right arrow keys, to rotate it."></canvas>
+      <div class="stage-box">
+        <canvas id="stage" tabindex="0" role="img" aria-label="Rows of hex bytes turning into a rotating low-poly 3D model. Drag, or use the left and right arrow keys, to rotate it."></canvas>
+        <p class="drop-hint" aria-hidden="true">Drop an .obj or .glb file</p>
+      </div>
       <div class="strip-tools">
         <div class="wrap strip-tools-in">
-          <div class="seg" role="group" aria-label="Model">
+          <div class="seg" id="model-group" role="group" aria-label="Model">
             <button type="button" data-model="fighter" aria-pressed="true">Fighter</button>
             <button type="button" data-model="walker" aria-pressed="false">Walker</button>
             <button type="button" data-model="tank" aria-pressed="false">Tank</button>
@@ -84,6 +87,14 @@
           <div class="seg" role="group" aria-label="Animation">
             <button type="button" data-jitter aria-pressed="false">PS1 jitter</button>
             <button type="button" data-pause aria-pressed="false">Pause</button>
+          </div>
+          <div class="seg">
+            <button type="button" id="open-model" aria-describedby="open-note">Open model</button>
+          </div>
+          <input type="file" id="model-file" accept=".obj,.glb,model/obj,model/gltf-binary,application/octet-stream" hidden>
+          <div class="strip-note">
+            <p id="open-note">Open or drop an .obj or .glb file. Stays in your browser. Nothing is uploaded.</p>
+            <p id="model-status" role="status" aria-live="polite"></p>
           </div>
         </div>
       </div>

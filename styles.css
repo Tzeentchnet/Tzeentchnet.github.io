@@ -248,6 +248,7 @@ h1 {
 .btn-main:hover { background: var(--ink); border-color: var(--ink); color: var(--ground); }
 
 .strip { border-block: 1px solid var(--line); }
+.stage-box { position: relative; }
 #stage {
   width: 100%;
   height: 260px;
@@ -257,16 +258,35 @@ h1 {
 #stage.dragging { cursor: grabbing; }
 #stage:focus-visible { outline-offset: -3px; border-radius: 0; }
 
+/* Shown only while files are dragged over the strip. */
+.drop-hint {
+  position: absolute;
+  inset: .75rem;
+  display: none;
+  place-items: center;
+  padding: 1rem;
+  background: var(--ground);
+  border: 2px dashed var(--accent);
+  border-radius: var(--radius);
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-align: center;
+  pointer-events: none;
+}
+.strip.dropping .drop-hint { display: grid; }
+
 /* The toolbar has its own row under the canvas at every width. */
 .strip-tools { border-top: 1px solid var(--line); padding-block: .75rem; }
 .strip-tools-in { display: flex; flex-wrap: wrap; gap: .5rem; }
 .seg {
   display: inline-flex;
+  max-width: 100%;
   background: var(--ground);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
 }
 .seg button {
+  flex: none;
   min-height: 40px;
   padding: 0 .8125rem;
   background: none;
@@ -286,6 +306,31 @@ h1 {
   box-shadow: inset 0 -2px 0 var(--accent);
 }
 .seg button:focus-visible { position: relative; z-index: 1; outline-offset: 1px; }
+
+/* The visitor's own file. It gives way before the toolbar overflows. */
+.seg .file-model {
+  flex: 0 1 auto;
+  min-width: 4.5rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.strip-note {
+  flex: 1 1 17rem;
+  align-self: center;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.4;
+}
+#model-status { color: var(--ink); overflow-wrap: anywhere; }
+#model-status.is-error { color: var(--accent); font-weight: 600; }
+
+@media (min-width: 46rem) {
+  .strip-note { padding-left: .5rem; }
+}
+@media (max-width: 24rem) {
+  .seg button { padding-inline: .625rem; }
+}
 
 /* Sections --------------------------------------------------------------- */
 
