@@ -1,0 +1,43 @@
+{
+ "owner": "Tzeentchnet",
+ "types": [
+  {"id":"recomp","label":"Recomps & native ports","unit":"Recomp"},
+  {"id":"blender","label":"Blender add-ons","unit":"Blender add-on"},
+  {"id":"unreal","label":"Unreal Engine","unit":"Unreal plugin"},
+  {"id":"tool","label":"Modding & tools","unit":"Tool"}
+ ],
+ "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","KillzoneLiberation-Recomp","CrimsonSkies-Blender","BruteForce","UnrealTail"],
+ "projects": {
+  "recomp": ["KillzoneRecomp-Extended","KillzoneLiberation-Recomp","KillzoneMercenary-Recomp","BruteForce","g-police-recomp","MetalGearAcid-Recomp","MetalGearAcid2-Recomp","MGSPortableOps","BFBC2-Recomp","Macross-VFX2-Recomp","SDF_Macross","DisneyPrincess-Recomp","StrawberryRE","Starflight","metal-slug-apple-silicon","metal-slug-x-apple-silicon","FastDOOM-IRIX","AC-Xi-Windows-Native-Recompilation","BloodWake-AppleSilicon","MechAssault2-AppleSilicon","GRFS-AppleSilicon","psp-recomp","vitarecomp"],
+  "blender": ["BC2_Blender","Battlefield-Refractor-Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","DXHR-Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","SourceIO-Forge","STO_Blender","WowExport-Blender"],
+  "unreal": ["Swash-UnrealEngine","UnrealTail","SSFog","UnrealBanana","HL2Unreal"],
+  "tool": ["guerrilla_py","Haloscripts","pimp-my-gun-web"]
+ },
+ "images": {
+  "Battlefield-Refractor-Blender":["vehicle-jeep-faav.png","weapon-bf2142-pac-assault-rifle.png","character-us-light-soldier.png"],
+  "Blender_XSI":["legacy-dog-posed.png"],"BlenderTools":["ue2rigify_2.png"],"BruteForce-Blender":["prop.png"],
+  "Chromehounds-Blender":["animated-character.png","socket-assembly.png"],
+  "CrimsonSkies-Blender":["pc_import.png","xbox_levelimport.png","xbox_import.png","pc_levelimport.png"],
+  "DBZBR-Blender":["map_10_overview.png","00_goku0_costume1_anim.png"],
+  "DXHR-Blender":["turret_floor.png","character_barrett.png","weapon_combatrifle.png","level_det_adam_apt_a.png"],
+  "FastDOOM-IRIX":["fastdoom.png"],"G-Police-Blender":["gpolice_texture_materials_preview.png","gpolice_representative_assets_preview.png"],
+  "g-police-recomp":["banner_gpolicerecomp.webp"],"GRFS-AppleSilicon":["campaign.jpg","guerrilla.jpg"],
+  "GundamBreaker-Blender":["chr4175-animation-material-preview.png"],"JStars-Blender":["levelimport_soulsociety.png"],
+  "Killzone-Blender-Importer":["HelghastAssaultHQ_ImportedMap.png","Hovertank_Import.png"],
+  "Killzone2_Blender":["Blender_KZ2_MapImport.png","Blender_KZ2_RiggedModels.png"],
+  "KillzoneLiberation-Blender":["out_c1m1_close.png","out_docks.png"],
+  "MAG-Blender":["map_kennicott.png","vehicle_cougar.png"],
+  "MGS4_Blender":["metal-gear-rex.png","level-s01a10l.png","character-snake-animation.png","prop-truck.png"],
+  "MGSPortableOps":["Banner_MGSPO_Recomp.png"],
+  "Macross-SDF-Blender":["queadluun-rau-front.png","macross-city-stage.png"],
+  "Macross-VFX2-Blender":["vf11-mod.png","enemy042-tmd.png"],
+  "MechAssault2-AppleSilicon":["banner.jpg"],"MechAssault2-Blender":["ma2_map_example.png","ma2_mechanimation.png"],
+  "OGStarfighter-Blender":["sf_n1_starfighter.jpg","jsf_level_06_mountain.jpg","sf_havoc.jpg"],
+  "PortableOps-Blender":["portable_ops_vehicle_zil131.png"],"QuakeBlend":["q3-bsp-import.png"],
+  "SSFog":["03_fog_plus_ssms.png","04_height_fog_plus_ssms.png"],
+  "STO_Blender":["sfa_LAYERED_overview.png","sov_graph_0.png"],
+  "Swash-UnrealEngine":["02_breaking_wave_swash.png","01_shoreline_overview.png","04_interactive_sand_channel.png","05_offshore_fft_horizon.png"],
+  "UnrealTail":["13_clouds_above_deck.png","02_weather_golden_cumulus.png","01_weather_sky_clear.png","05_weather_thunderstorm.png"],
+  "pimp-my-gun-web":["screenshot.png"]
+ }
+}

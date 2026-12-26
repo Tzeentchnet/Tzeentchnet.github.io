@@ -1,0 +1,873 @@
+{
+ "KillzoneRecomp-Extended": {
+  "title": "Killzone",
+  "subtitle": "PS2 recompilation for Windows",
+  "blurb": "Play Killzone (2004) natively on PC from your own disc image, with mouse and keyboard, high frame rates, ultrawide and upscaling. FSR 3 support is experimental.",
+  "tags": [
+   "PS2",
+   "Windows",
+   "Vulkan",
+   "Direct3D 12",
+   "Direct3D 11"
+  ],
+  "alts": []
+ },
+ "KillzoneLiberation-Recomp": {
+  "title": "Killzone: Liberation",
+  "subtitle": "PSP recompilation for Windows and macOS",
+  "blurb": "Build a native version of Killzone: Liberation from source and your own USA disc image, with optional twin-stick controls. No ready-made executable is provided.",
+  "tags": [
+   "PSP",
+   "Windows",
+   "Apple Silicon",
+   "Vulkan",
+   "Direct3D 12"
+  ],
+  "alts": []
+ },
+ "KillzoneMercenary-Recomp": {
+  "title": "Killzone Mercenary",
+  "subtitle": "PS Vita recompilation for Windows",
+  "blurb": "Follow a work-in-progress effort to recompile Killzone Mercenary into a native Windows x64 executable. The game does not boot yet.",
+  "tags": [
+   "PS Vita",
+   "Windows",
+   "Vulkan",
+   "Direct3D 12"
+  ],
+  "alts": []
+ },
+ "BruteForce": {
+  "title": "Brute Force",
+  "subtitle": "Xbox recompilation for Windows",
+  "blurb": "Build an early native Windows port of Brute Force from your own North American disc image. It renders through Direct3D 11, with experimental Vulkan support.",
+  "tags": [
+   "Xbox",
+   "Windows",
+   "Direct3D 11",
+   "Vulkan"
+  ],
+  "alts": []
+ },
+ "g-police-recomp": {
+  "title": "G-Police",
+  "subtitle": "PlayStation recompilation and research",
+  "blurb": "Build the game from your own USA discs and read notes on its code and asset formats. In active development: both discs pass startup checks, but a full playthrough is untested.",
+  "tags": [
+   "PlayStation",
+   "Static recompilation",
+   "Reverse engineering"
+  ],
+  "alts": [
+   "G-Police Recompiled banner"
+  ]
+ },
+ "MetalGearAcid-Recomp": {
+  "title": "Metal Gear Acid",
+  "subtitle": "PSP recompilation for Windows",
+  "blurb": "Build Metal Gear Acid as a native Windows program from source and your own USA disc. The project is in active development and current builds are experimental.",
+  "tags": [
+   "PSP",
+   "Windows",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "MetalGearAcid2-Recomp": {
+  "title": "Metal Gear Acid 2",
+  "subtitle": "PSP recompilation for Windows",
+  "blurb": "Build Metal Gear Acid 2 for Windows from source and your own USA disc image. This is a testing and evaluation release with no claim of full-game compatibility.",
+  "tags": [
+   "PSP",
+   "Windows",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "MGSPortableOps": {
+  "title": "Metal Gear Solid: Portable Ops",
+  "subtitle": "PSP recompilation for Windows",
+  "blurb": "Build a development version from your own USA disc image using a setup manager. First-mission bring-up works, but it is not yet a playable release.",
+  "tags": [
+   "PSP",
+   "Windows",
+   "Direct3D 12",
+   "Static recompilation"
+  ],
+  "alts": [
+   "Metal Gear Solid: Portable Ops Recomp banner"
+  ]
+ },
+ "BFBC2-Recomp": {
+  "title": "Battlefield: Bad Company 2",
+  "subtitle": "Xbox 360 recompilation for PC",
+  "blurb": "Build the Xbox 360 version as a native PC program from your own disc image, with controller support and mouse and keyboard mapped on top. Built on ReXGlue.",
+  "tags": [
+   "Xbox 360",
+   "ReXGlue",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "Macross-VFX2-Recomp": {
+  "title": "Macross VF-X2",
+  "subtitle": "PlayStation recompilation for PC",
+  "blurb": "Run the Japanese release on PC with Vulkan, 4x resolution, fast loading and English localization tooling. Work in progress: it reaches 3D gameplay, but full-game compatibility is not claimed.",
+  "tags": [
+   "PlayStation",
+   "Vulkan",
+   "PGXP",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "SDF_Macross": {
+  "title": "Chou Jikuu Yousai Macross",
+  "subtitle": "PS2 recompilation for Windows",
+  "blurb": "Drop your own Japanese disc image on the program to build and start the game natively with a Vulkan renderer. This is a research-stage project with known compatibility limits.",
+  "tags": [
+   "PS2",
+   "Windows",
+   "Vulkan",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "DisneyPrincess-Recomp": {
+  "title": "Disney Princess: Enchanted Journey",
+  "subtitle": "PS2 recompilation for PC",
+  "blurb": "Build a PC version from your own USA disc. Work in progress: a new game reaches free roam and Belle Chapter 1 plays at 30 fps, with audio issues still open.",
+  "tags": [
+   "PS2",
+   "PS2Recomp",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "StrawberryRE": {
+  "title": "Strawberry Shortcake: The Sweet Dreams Game",
+  "subtitle": "Engine reimplementation for Windows",
+  "blurb": "Install and run the original 2007 PC game on Windows 11 from your own disc. The new engine meant to replace the original is available as a preview.",
+  "tags": [
+   "Windows",
+   "Direct3D 11",
+   "Vulkan",
+   "Reverse engineering"
+  ],
+  "alts": []
+ },
+ "Starflight": {
+  "title": "Starflight",
+  "subtitle": "Sega Genesis recompilation for Apple Silicon",
+  "blurb": "Explore early native recompilation work using your own ROM. Tested paths cover starport launch, orbit, a planetary landing and the return to orbit.",
+  "tags": [
+   "Sega Genesis",
+   "Apple Silicon",
+   "macOS",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "metal-slug-apple-silicon": {
+  "title": "Metal Slug",
+  "subtitle": "Neo Geo recompilation for Apple Silicon",
+  "blurb": "Build and play Metal Slug as a native macOS 13+ app from your own verified MAME ROM set, with a dedicated Metal renderer.",
+  "tags": [
+   "Neo Geo",
+   "Apple Silicon",
+   "macOS",
+   "Metal",
+   "SDL3"
+  ],
+  "alts": []
+ },
+ "metal-slug-x-apple-silicon": {
+  "title": "Metal Slug X",
+  "subtitle": "Neo Geo recompilation for Apple Silicon",
+  "blurb": "Build and play Metal Slug X as a native macOS 13+ app from your own verified MAME ROM set, with a dedicated Metal renderer.",
+  "tags": [
+   "Neo Geo",
+   "Apple Silicon",
+   "macOS",
+   "Metal",
+   "SDL3"
+  ],
+  "alts": []
+ },
+ "FastDOOM-IRIX": {
+  "title": "FastDoom for SGI IRIX",
+  "subtitle": "FastDoom port for IRIX 6.5",
+  "blurb": "Run FastDoom on IRIX 6.5 with Doom-compatible IWADs to test graphics in the IRIS emulator. Experimental and early in development; music is not implemented.",
+  "tags": [
+   "IRIX",
+   "MIPS",
+   "IRIS emulator",
+   "Doom"
+  ],
+  "alts": [
+   "FastDoom running on IRIX"
+  ]
+ },
+ "AC-Xi-Windows-Native-Recompilation": {
+  "title": "Ace Combat Xi: Skies of Incursion",
+  "subtitle": "iOS recompilation for Windows",
+  "blurb": "Build and play the iOS game on Windows x64 from your own 1.1.3 IPA. This fork has no release of its own, so its changes require building from source.",
+  "tags": [
+   "iOS",
+   "Windows",
+   "Vulkan",
+   "ANGLE",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "BloodWake-AppleSilicon": {
+  "title": "Blood Wake",
+  "subtitle": "Xbox recompilation for Apple Silicon",
+  "blurb": "Build and play Blood Wake on a Mac from your own North American disc, with a Metal renderer. This is a development build: gamepads do not work yet.",
+  "tags": [
+   "Xbox",
+   "Apple Silicon",
+   "macOS",
+   "Metal"
+  ],
+  "alts": []
+ },
+ "MechAssault2-AppleSilicon": {
+  "title": "MechAssault 2: Lone Wolf",
+  "subtitle": "Xbox recompilation for Apple Silicon",
+  "blurb": "Build a native Mac version from a dump of your own US disc, with a Metal renderer. Work in progress for developers, with no app, installer or release.",
+  "tags": [
+   "Xbox",
+   "Apple Silicon",
+   "macOS",
+   "Metal"
+  ],
+  "alts": [
+   "MechAssault 2 for Apple Silicon banner"
+  ]
+ },
+ "GRFS-AppleSilicon": {
+  "title": "Ghost Recon Future Soldier",
+  "subtitle": "Xbox 360 recompilation for Apple Silicon",
+  "blurb": "Install from your own ISO with a native macOS launcher, then play Campaign, Gunsmith and Guerrilla or join online PvP and co-op rooms. Shader compilation can still cause stutters.",
+  "tags": [
+   "Xbox 360",
+   "Apple Silicon",
+   "macOS",
+   "Metal"
+  ],
+  "alts": [
+   "Ghost Recon Future Soldier campaign",
+   "Ghost Recon Future Soldier Guerrilla mode"
+  ]
+ },
+ "psp-recomp": {
+  "title": "PSP Static Recompiler",
+  "subtitle": "PSP recompilation toolkit and runtime",
+  "blurb": "Translate a PSP game's executable into C, link it with a native runtime and compile it for Windows or Apple Silicon. Used by the Killzone: Liberation and Metal Gear Acid recomps.",
+  "tags": [
+   "PSP",
+   "Windows",
+   "Apple Silicon",
+   "Direct3D 12",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "vitarecomp": {
+  "title": "vitarecomp",
+  "subtitle": "PS Vita static recompilation toolkit",
+  "blurb": "Use the analysis tools, recompiler and runtime to translate PlayStation Vita games from ARM into native C. Bring your own dump; no game data is included.",
+  "tags": [
+   "PS Vita",
+   "ARM",
+   "Static recompilation"
+  ],
+  "alts": []
+ },
+ "BC2_Blender": {
+  "title": "Battlefield: Bad Company 2",
+  "subtitle": "Frostbite 1 importer for Blender",
+  "blurb": "Browse game archives and import meshes, textures, characters, vehicles and maps from Bad Company 2 and Battlefield 1943. Support varies by asset and platform.",
+  "tags": [
+   "Blender 5.2",
+   "Frostbite",
+   "Xbox 360",
+   "Windows"
+  ],
+  "alts": []
+ },
+ "Battlefield-Refractor-Blender": {
+  "title": "Battlefield Refractor",
+  "subtitle": "Refractor 2 asset toolset for Blender",
+  "blurb": "Import, edit and export assets and maps from Battlefield 2, Battlefield 2142 and other Refractor 2 games. In active development, so back up production assets first.",
+  "tags": [
+   "Blender 5.2",
+   "Refractor 2",
+   "Battlefield 2",
+   "Battlefield 2142"
+  ],
+  "alts": [
+   "FAAV jeep vehicle",
+   "Battlefield 2142 PAC assault rifle",
+   "US light soldier character"
+  ]
+ },
+ "Blender_XSI": {
+  "title": "Autodesk Softimage",
+  "subtitle": "XSI, SCN and EMDL importer for Blender",
+  "blurb": "Import Softimage scenes and models with materials, skeletons, skinning and animation, without needing Softimage installed.",
+  "tags": [
+   "Blender 5.2",
+   "Softimage",
+   "dotXSI"
+  ],
+  "alts": [
+   "Legacy dog model in a pose"
+  ]
+ },
+ "BlenderLight": {
+  "title": "BlenderLight",
+  "subtitle": "LightWave object importer for Blender",
+  "blurb": "Import LightWave LWOB, LWO2 and LWO3 objects with layers, materials, UVs, weight maps and morphs. LWO3 support covers commonly used geometry and material portions.",
+  "tags": [
+   "Blender 5.2",
+   "LightWave",
+   "NumPy"
+  ],
+  "alts": []
+ },
+ "BlenderMax": {
+  "title": "BlenderMax",
+  "subtitle": "3ds Max scene importer for Blender",
+  "blurb": "Open Autodesk 3ds Max .max files in Blender with geometry, splines, materials, layers and animation, without a 3ds Max installation.",
+  "tags": [
+   "Blender 5.2",
+   "3ds Max",
+   "NumPy"
+  ],
+  "alts": []
+ },
+ "Blender-v5-DAE-Importer-Add-on": {
+  "title": "Simple COLLADA",
+  "subtitle": "DAE importer and exporter for Blender",
+  "blurb": "Import and export .dae files in Blender 5, where official support was removed. Handles hierarchies, materials, armatures, animation, cameras and lights.",
+  "tags": [
+   "Blender 5",
+   "COLLADA",
+   "NumPy"
+  ],
+  "alts": []
+ },
+ "BlenderGIS_HyperEdition": {
+  "title": "BlenderGIS Hyper Edition",
+  "subtitle": "Geospatial data extension for Blender",
+  "blurb": "Import, create and manage geospatial data in Blender 5.0 to 5.2 on Windows x64. An independently maintained fork of BlenderGIS.",
+  "tags": [
+   "Blender 5",
+   "GIS",
+   "Windows"
+  ],
+  "alts": []
+ },
+ "BlenderTools": {
+  "title": "Blender Tools",
+  "subtitle": "Blender to Unreal Engine add-ons",
+  "blurb": "Use Send to Unreal and UE to Rigify in game workflows between Blender and Unreal. The upgrade to Blender 5.x and Unreal Engine 5.7 is a work in progress.",
+  "tags": [
+   "Blender 5",
+   "Unreal Engine 5.7",
+   "Rigify"
+  ],
+  "alts": [
+   "UE to Rigify screenshot"
+  ]
+ },
+ "TexTools-Blender": {
+  "title": "TexTools",
+  "subtitle": "UV and texture tools for Blender",
+  "blurb": "Align, rectify, sort and randomize UV layouts, bake textures, manage texel density and work with Color IDs in Blender 5 and later.",
+  "tags": [
+   "Blender 5",
+   "UV tools",
+   "Texture baking"
+  ],
+  "alts": []
+ },
+ "BruteForce-Blender": {
+  "title": "Brute Force",
+  "subtitle": "Xbox asset importer for Blender",
+  "blurb": "Browse your own disc image and import models, materials, textures, animations, maps and collision into Blender without extracting files.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox"
+  ],
+  "alts": [
+   "Brute Force prop model"
+  ]
+ },
+ "Chromehounds-Blender": {
+  "title": "Chromehounds",
+  "subtitle": "Xbox 360 asset importer for Blender",
+  "blurb": "Import HOUND parts, characters, props, animations and levels from an ISO or extracted game folder, and combine parts into assemblies.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox 360",
+   "NumPy"
+  ],
+  "alts": [
+   "Animated Chromehounds character",
+   "HOUND socket assembly"
+  ]
+ },
+ "CrimsonSkies-Blender": {
+  "title": "Crimson Skies",
+  "subtitle": "PC and Xbox importer for Blender",
+  "blurb": "Import aircraft, materials, animations and levels from Crimson Skies on PC and High Road to Revenge on Xbox, using your own copies of the games.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox",
+   "Windows"
+  ],
+  "alts": [
+   "Crimson Skies PC import",
+   "Crimson Skies Xbox level import",
+   "Crimson Skies Xbox import",
+   "Crimson Skies PC level import"
+  ]
+ },
+ "CryBlend": {
+  "title": "CryBlend",
+  "subtitle": "CryEngine asset importer for Blender",
+  "blurb": "Import CryEngine and Star Citizen geometry, skinned characters, animation, materials and morph targets with no external converter. Work in progress.",
+  "tags": [
+   "Blender 5",
+   "CryEngine",
+   "Star Citizen",
+   "Crysis"
+  ],
+  "alts": []
+ },
+ "DBZBR-Blender": {
+  "title": "Dragon Ball Zenkai Battle Royale",
+  "subtitle": "Arcade asset importer for Blender",
+  "blurb": "Import characters, costumes, animations and stages straight from the Namco System 357 game's compressed packs, and read the format documentation.",
+  "tags": [
+   "Blender 5.2",
+   "Namco System 357",
+   "NumPy"
+  ],
+  "alts": [
+   "Overview of map 10",
+   "Animated Goku model in costume 1"
+  ]
+ },
+ "DXHR-Blender": {
+  "title": "Deus Ex: Human Revolution",
+  "subtitle": "Director's Cut importer for Blender",
+  "blurb": "Import models, skeletons, animations, materials and levels directly from the game's archives or unpacked folders. Requires your own copy of the game.",
+  "tags": [
+   "Blender 5.2",
+   "Deus Ex"
+  ],
+  "alts": [
+   "Floor turret model",
+   "Barrett character model",
+   "Combat rifle model",
+   "Adam's apartment level, section A"
+  ]
+ },
+ "G-Police-Blender": {
+  "title": "G-Police",
+  "subtitle": "PlayStation and PC importer for Blender",
+  "blurb": "Catalog and import geometry and textures from your own PlayStation or Windows copy of G-Police, and export selected XA audio.",
+  "tags": [
+   "Blender 5.2",
+   "PlayStation",
+   "Windows"
+  ],
+  "alts": [
+   "Preview of G-Police textures and materials",
+   "Preview of representative G-Police assets"
+  ]
+ },
+ "GRFS-Blender": {
+  "title": "Ghost Recon Future Soldier",
+  "subtitle": "Xbox 360 asset importer for Blender",
+  "blurb": "Scan your own game data and import models, textures, rigs, animations and levels. Assets added by DLC or Title Update 3 are not imported.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox 360"
+  ],
+  "alts": []
+ },
+ "GundamBreaker-Blender": {
+  "title": "Gundam Breaker",
+  "subtitle": "PS3 and Vita importer for Blender",
+  "blurb": "Import models, skeletons, materials and textures from Gundam Breaker (PS3) and Gundam Breaker 3 (Vita), plus PS3 animations.",
+  "tags": [
+   "Blender 5.2",
+   "PS3",
+   "PS Vita",
+   "NumPy"
+  ],
+  "alts": [
+   "Animation and material preview of model chr4175"
+  ]
+ },
+ "Insomniac_Blender": {
+  "title": "Insomniac Asset IO",
+  "subtitle": "Resistance and Ratchet importer for Blender",
+  "blurb": "Import models, materials, animations and levels from Resistance 1 to 3 and Ratchet & Clank Future: Tools of Destruction. Resistance: Burning Skies support is experimental.",
+  "tags": [
+   "Blender 5.2",
+   "PS3",
+   "PS Vita"
+  ],
+  "alts": []
+ },
+ "JStars-Blender": {
+  "title": "J-Stars Victory VS+",
+  "subtitle": "PS3 asset importer for Blender",
+  "blurb": "Scan your own disc image, then import characters, skeletons, motions, materials and stages from a sidebar panel.",
+  "tags": [
+   "Blender 5.2",
+   "PS3"
+  ],
+  "alts": [
+   "Imported Soul Society stage"
+  ]
+ },
+ "Killzone-Blender-Importer": {
+  "title": "Killzone Asset Tools",
+  "subtitle": "Killzone importer for Blender",
+  "blurb": "Browse, inspect and import Killzone maps, models, weapons and textures. Native game formats are read-only, so edits cannot be written back.",
+  "tags": [
+   "Blender 5.2",
+   "Killzone"
+  ],
+  "alts": [
+   "Imported Helghast Assault HQ map",
+   "Imported hovertank model"
+  ]
+ },
+ "Killzone2_Blender": {
+  "title": "Killzone 2",
+  "subtitle": "PS3 asset importer for Blender",
+  "blurb": "Import models, textured maps, rigs and animations from the US retail release, and read reverse-engineered notes on its file formats.",
+  "tags": [
+   "Blender 5.2",
+   "PS3",
+   "Killzone"
+  ],
+  "alts": [
+   "Killzone 2 map imported in Blender",
+   "Killzone 2 rigged models in Blender"
+  ]
+ },
+ "KillzoneLiberation-Blender": {
+  "title": "Killzone: Liberation",
+  "subtitle": "PSP asset importer for Blender",
+  "blurb": "Import whole levels, static and skinned models, materials and textures from your own UMD image or extracted .core lumps.",
+  "tags": [
+   "Blender 5.2",
+   "PSP",
+   "Killzone"
+  ],
+  "alts": [
+   "Close view of map c1m1",
+   "Docks map"
+  ]
+ },
+ "Macross-SDF-Blender": {
+  "title": "Chou Jikuu Yousai Macross",
+  "subtitle": "PS2 asset importer for Blender",
+  "blurb": "Import models, textures, stages, skeletal motions and Valkyrie transformations from your own Japanese disc image or extracted files.",
+  "tags": [
+   "Blender 5.2",
+   "PS2",
+   "Macross"
+  ],
+  "alts": [
+   "Front view of the Queadluun-Rau",
+   "Macross City stage"
+  ]
+ },
+ "Macross-VFX2-Blender": {
+  "title": "Macross VF-X2",
+  "subtitle": "PlayStation model importer for Blender",
+  "blurb": "Import TMD and MOD models with TIM and TIX textures from files extracted from your own copy of the game.",
+  "tags": [
+   "Blender 5.2",
+   "PlayStation",
+   "Macross"
+  ],
+  "alts": [
+   "VF-11 MOD model",
+   "Enemy 042 TMD model"
+  ]
+ },
+ "MAG-Blender": {
+  "title": "MAG",
+  "subtitle": "PS3 asset importer for Blender",
+  "blurb": "Browse your decrypted disc image and import characters, animations, weapons, vehicles, props and complete maps. Needs Blender 4.4 or newer.",
+  "tags": [
+   "Blender 4.4",
+   "Blender 5.2",
+   "PS3"
+  ],
+  "alts": [
+   "Kennicott map",
+   "Cougar vehicle"
+  ]
+ },
+ "ME3_Blender": {
+  "title": "Mass Explorer",
+  "subtitle": "Mass Effect importer for Blender",
+  "blurb": "Import levels, characters, animations, cutscenes and conversations from Mass Effect Legendary Edition and the 2012 Mass Effect 3, without external tools.",
+  "tags": [
+   "Blender 5.2",
+   "Mass Effect",
+   "NumPy"
+  ],
+  "alts": []
+ },
+ "MechAssault2-Blender": {
+  "title": "MechAssault 2: Lone Wolf",
+  "subtitle": "Xbox asset importer for Blender",
+  "blurb": "Import models, materials, skeletons, animations and full maps from Xbox disc images, .mgf archives or extracted files.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox"
+  ],
+  "alts": [
+   "Example MechAssault 2 map",
+   "MechAssault 2 mech animation"
+  ]
+ },
+ "MGS4_Blender": {
+  "title": "Metal Gear Solid 4 Remastered",
+  "subtitle": "PC asset importer for Blender",
+  "blurb": "Import characters, props, levels and animations directly from the installed PC release, without running the game or any bundled executable.",
+  "tags": [
+   "Blender 5.2",
+   "Windows",
+   "Metal Gear Solid"
+  ],
+  "alts": [
+   "Metal Gear REX",
+   "Level s01a10l",
+   "Snake character animation",
+   "Truck prop"
+  ]
+ },
+ "NifBlend": {
+  "title": "NifBlend",
+  "subtitle": "NIF and KF tools for Blender",
+  "blurb": "Import and export NIF and KF files for Bethesda game modding. Pre-alpha: import coverage is broader than export, and output is not guaranteed to be game-ready.",
+  "tags": [
+   "Blender 5",
+   "NIF",
+   "Bethesda",
+   "Modding"
+  ],
+  "alts": []
+ },
+ "OGStarfighter-Blender": {
+  "title": "Star Wars: Starfighter and Jedi Starfighter",
+  "subtitle": "Europa Engine importer for Blender",
+  "blurb": "Import vehicles, materials, animations and complete levels from your own disc image, extracted disc folder or individual packages.",
+  "tags": [
+   "Blender 5.2",
+   "PS2",
+   "Star Wars"
+  ],
+  "alts": [
+   "N-1 Starfighter from Starfighter",
+   "Mountain level 06 from Jedi Starfighter",
+   "Havoc from Starfighter"
+  ]
+ },
+ "OOTR_Blender": {
+  "title": "Ocarina of Time Remake",
+  "subtitle": "Switch 2 asset importer for Blender",
+  "blurb": "Import models, skeletal animations, level placements and terrain from your own decrypted game dump. No game data or keys are included.",
+  "tags": [
+   "Blender 5.2",
+   "Switch 2",
+   "Zelda"
+  ],
+  "alts": []
+ },
+ "PortableOps-Blender": {
+  "title": "Metal Gear Solid: Portable Ops",
+  "subtitle": "PSP asset importer for Blender",
+  "blurb": "Import characters, vehicles, weapons, props, stages and optional motions from files extracted from your own USA disc.",
+  "tags": [
+   "Blender 5.2",
+   "PSP",
+   "Metal Gear Solid"
+  ],
+  "alts": [
+   "ZIL-131 vehicle from Portable Ops"
+  ]
+ },
+ "QuakeBlend": {
+  "title": "QuakeBlend",
+  "subtitle": "Quake and GoldSrc importer for Blender",
+  "blurb": "Import Quake 1, 2 and 3 maps and textures, plus GoldSrc BSP v30 levels, with entities as lights, cameras and empties.",
+  "tags": [
+   "Blender 5",
+   "Quake",
+   "GoldSrc"
+  ],
+  "alts": [
+   "Imported Quake 3 BSP map"
+  ]
+ },
+ "SourceIO-Forge": {
+  "title": "SourceIO Forge",
+  "subtitle": "Source engine asset importer for Blender",
+  "blurb": "Import models, maps, materials, textures and animations from GoldSrc, Source and Source 2 games, and author static assets for CS2 and Source 1.",
+  "tags": [
+   "Blender 5.2",
+   "GoldSrc",
+   "Source",
+   "Source 2"
+  ],
+  "alts": []
+ },
+ "STO_Blender": {
+  "title": "Star Trek Online",
+  "subtitle": "Game asset importer for Blender",
+  "blurb": "Browse your game installation and import ships, characters and whole zones, then change ship skins from a panel in Blender.",
+  "tags": [
+   "Blender 5.2",
+   "Star Trek Online"
+  ],
+  "alts": [
+   "Overview of layered Starfleet Academy zone",
+   "Sovereign-class ship"
+  ]
+ },
+ "WowExport-Blender": {
+  "title": "WowExport-Blender",
+  "subtitle": "World of Warcraft exporter for Blender",
+  "blurb": "Export World of Warcraft assets directly to .blend, or import models and map tiles with materials, foliage and liquids. An independent fork of wow.export.",
+  "tags": [
+   "Blender 5",
+   "World of Warcraft"
+  ],
+  "alts": []
+ },
+ "Swash-UnrealEngine": {
+  "title": "UnrealShore",
+  "subtitle": "Ocean and shore simulation for Unreal",
+  "blurb": "Simulate ocean waves, breaking surf, swash and wet, deformable sand on the GPU in real time, working with Unreal's Water and Landscape systems.",
+  "tags": [
+   "Unreal Engine 5.8",
+   "GPU simulation",
+   "Water"
+  ],
+  "alts": [
+   "Breaking wave and swash",
+   "Shoreline overview",
+   "Interactive sand channel",
+   "Offshore FFT waves to the horizon"
+  ]
+ },
+ "UnrealTail": {
+  "title": "UnrealTail",
+  "subtitle": "Sky and weather system for Unreal",
+  "blurb": "Add a procedural sky, volumetric clouds, lightning and windshield rain, with six weather presets. An unofficial port of the tailfin project's system.",
+  "tags": [
+   "Unreal Engine 5.8",
+   "Volumetric clouds",
+   "Weather",
+   "HLSL"
+  ],
+  "alts": [
+   "Clouds seen from above the deck",
+   "Golden cumulus weather",
+   "Clear sky weather",
+   "Thunderstorm weather"
+  ]
+ },
+ "SSFog": {
+  "title": "Screen Space Multiple Scattering",
+  "subtitle": "Fog scattering plugin for Unreal",
+  "blurb": "Diffuse bright lights softly through fog, mist and haze with a screen-space effect. Ported from the SSMS project for Unity, with a sample scene.",
+  "tags": [
+   "Unreal Engine 5.8",
+   "Fog",
+   "Post-processing"
+  ],
+  "alts": [
+   "Fog with SSMS",
+   "Height fog with SSMS"
+  ]
+ },
+ "UnrealBanana": {
+  "title": "Unreal Banana",
+  "subtitle": "AI image generation plugin for Unreal",
+  "blurb": "Turn a viewport or prompt into images with Nano Banana models through Gemini, FAL.ai or Replicate. Experimental, and not yet verified against the live vendor APIs.",
+  "tags": [
+   "Unreal Engine 5.8",
+   "AI images",
+   "Gemini",
+   "FAL.ai",
+   "Replicate"
+  ],
+  "alts": []
+ },
+ "HL2Unreal": {
+  "title": "HL2 BSP Importer",
+  "subtitle": "Source map importer for Unreal",
+  "blurb": "Bring Half-Life 2 era .bsp maps into the Unreal editor as meshes, props and entity data, with optional materials and textures. BSP v21 and later is not supported.",
+  "tags": [
+   "Unreal Engine 5.7",
+   "Source",
+   "Half-Life 2"
+  ],
+  "alts": []
+ },
+ "guerrilla_py": {
+  "title": "Guerrilla (Python)",
+  "subtitle": "Halo CE tag editor in Python",
+  "blurb": "Browse and edit Halo CE tags in a Python version of the Guerrilla editor, with no C++ build chain. Audio preview is currently Windows-only.",
+  "tags": [
+   "Halo CE",
+   "Python",
+   "Tkinter",
+   "Modding"
+  ],
+  "alts": []
+ },
+ "Haloscripts": {
+  "title": "HaloScript Collection",
+  "subtitle": "Legacy scripts for Halo mapping",
+  "blurb": "Use a collection of .hsc scripts for multiplayer gametypes, scenario events and map utilities with the Halo Editing Kit or MCC mod tools.",
+  "tags": [
+   "Halo CE",
+   "Halo MCC",
+   "HaloScript",
+   "Modding"
+  ],
+  "alts": []
+ },
+ "pimp-my-gun-web": {
+  "title": "Pimp My Gun",
+  "subtitle": "2D gun design editor for browsers",
+  "blurb": "Assemble stylized 2D guns from 894 parts, recolor and layer them, import your own parts and export to PNG. Runs in the browser without Flash.",
+  "tags": [
+   "Web",
+   "TypeScript",
+   "Fabric.js",
+   "Vite"
+  ],
+  "alts": [
+   "Screenshot of the Pimp My Gun web editor"
+  ]
+ }
+}

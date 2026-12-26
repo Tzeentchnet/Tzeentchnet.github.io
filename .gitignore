@@ -1,0 +1,7 @@
+tools/.venv/
+tools/.state/
+tools/ref-*.jpg
+__pycache__/
+.claude/
+.env
+tools/.ant/

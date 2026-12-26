@@ -1,0 +1,2081 @@
+{
+ "owner": "Tzeentchnet",
+ "types": [
+  {
+   "id": "recomp",
+   "label": "Recomps & native ports",
+   "unit": "Recomp"
+  },
+  {
+   "id": "blender",
+   "label": "Blender add-ons",
+   "unit": "Blender add-on"
+  },
+  {
+   "id": "unreal",
+   "label": "Unreal Engine",
+   "unit": "Unreal plugin"
+  },
+  {
+   "id": "tool",
+   "label": "Modding & tools",
+   "unit": "Tool"
+  }
+ ],
+ "projects": [
+  {
+   "id": "KillzoneRecomp-Extended",
+   "type": "recomp",
+   "title": "Killzone",
+   "subtitle": "PS2 recompilation for Windows",
+   "blurb": "Play Killzone (2004) natively on PC from your own disc image, with mouse and keyboard, high frame rates, ultrawide and upscaling. FSR 3 support is experimental.",
+   "tags": [
+    "PS2",
+    "Windows",
+    "Vulkan",
+    "Direct3D 12",
+    "Direct3D 11"
+   ],
+   "url": "https://github.com/Tzeentchnet/KillzoneRecomp-Extended",
+   "language": "C++",
+   "stars": 33,
+   "created": "2026-10-17",
+   "updated": "2026-12-25",
+   "release": null,
+   "forkOf": null,
+   "featured": 1,
+   "images": []
+  },
+  {
+   "id": "KillzoneLiberation-Recomp",
+   "type": "recomp",
+   "title": "Killzone: Liberation",
+   "subtitle": "PSP recompilation for Windows and macOS",
+   "blurb": "Build a native version of Killzone: Liberation from source and your own USA disc image, with optional twin-stick controls. No ready-made executable is provided.",
+   "tags": [
+    "PSP",
+    "Windows",
+    "Apple Silicon",
+    "Vulkan",
+    "Direct3D 12"
+   ],
+   "url": "https://github.com/Tzeentchnet/KillzoneLiberation-Recomp",
+   "language": "Python",
+   "stars": 29,
+   "created": "2026-10-19",
+   "updated": "2026-11-23",
+   "release": null,
+   "forkOf": null,
+   "featured": 5,
+   "images": []
+  },
+  {
+   "id": "KillzoneMercenary-Recomp",
+   "type": "recomp",
+   "title": "Killzone Mercenary",
+   "subtitle": "PS Vita recompilation for Windows",
+   "blurb": "Follow a work-in-progress effort to recompile Killzone Mercenary into a native Windows x64 executable. The game does not boot yet.",
+   "tags": [
+    "PS Vita",
+    "Windows",
+    "Vulkan",
+    "Direct3D 12"
+   ],
+   "url": "https://github.com/Tzeentchnet/KillzoneMercenary-Recomp",
+   "language": "PowerShell",
+   "stars": 6,
+   "created": "2026-10-25",
+   "updated": "2026-10-26",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BruteForce",
+   "type": "recomp",
+   "title": "Brute Force",
+   "subtitle": "Xbox recompilation for Windows",
+   "blurb": "Build an early native Windows port of Brute Force from your own North American disc image. It renders through Direct3D 11, with experimental Vulkan support.",
+   "tags": [
+    "Xbox",
+    "Windows",
+    "Direct3D 11",
+    "Vulkan"
+   ],
+   "url": "https://github.com/Tzeentchnet/BruteForce",
+   "language": "C",
+   "stars": 27,
+   "created": "2026-10-31",
+   "updated": "2026-12-23",
+   "release": {
+    "tag": "v0.1.5",
+    "url": "https://github.com/Tzeentchnet/BruteForce/releases/tag/v0.1.5"
+   },
+   "forkOf": null,
+   "featured": 7,
+   "images": []
+  },
+  {
+   "id": "g-police-recomp",
+   "type": "recomp",
+   "title": "G-Police",
+   "subtitle": "PlayStation recompilation and research",
+   "blurb": "Build the game from your own USA discs and read notes on its code and asset formats. In active development: both discs pass startup checks, but a full playthrough is untested.",
+   "tags": [
+    "PlayStation",
+    "Static recompilation",
+    "Reverse engineering"
+   ],
+   "url": "https://github.com/Tzeentchnet/g-police-recomp",
+   "language": "Python",
+   "stars": 21,
+   "created": "2026-11-04",
+   "updated": "2026-11-21",
+   "release": null,
+   "forkOf": null,
+   "featured": 3,
+   "images": [
+    {
+     "src": "assets/img/g-police-recomp-1.webp",
+     "w": 1280,
+     "h": 512,
+     "alt": "G-Police Recompiled banner"
+    }
+   ]
+  },
+  {
+   "id": "MetalGearAcid-Recomp",
+   "type": "recomp",
+   "title": "Metal Gear Acid",
+   "subtitle": "PSP recompilation for Windows",
+   "blurb": "Build Metal Gear Acid as a native Windows program from source and your own USA disc. The project is in active development and current builds are experimental.",
+   "tags": [
+    "PSP",
+    "Windows",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/MetalGearAcid-Recomp",
+   "language": "Python",
+   "stars": 16,
+   "created": "2026-10-21",
+   "updated": "2026-12-02",
+   "release": {
+    "tag": "v0.3.0",
+    "url": "https://github.com/Tzeentchnet/MetalGearAcid-Recomp/releases/tag/v0.3.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "MetalGearAcid2-Recomp",
+   "type": "recomp",
+   "title": "Metal Gear Acid 2",
+   "subtitle": "PSP recompilation for Windows",
+   "blurb": "Build Metal Gear Acid 2 for Windows from source and your own USA disc image. This is a testing and evaluation release with no claim of full-game compatibility.",
+   "tags": [
+    "PSP",
+    "Windows",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/MetalGearAcid2-Recomp",
+   "language": "Python",
+   "stars": 19,
+   "created": "2026-10-23",
+   "updated": "2026-11-27",
+   "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/Tzeentchnet/MetalGearAcid2-Recomp/releases/tag/v0.1.1"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "MGSPortableOps",
+   "type": "recomp",
+   "title": "Metal Gear Solid: Portable Ops",
+   "subtitle": "PSP recompilation for Windows",
+   "blurb": "Build a development version from your own USA disc image using a setup manager. First-mission bring-up works, but it is not yet a playable release.",
+   "tags": [
+    "PSP",
+    "Windows",
+    "Direct3D 12",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/MGSPortableOps",
+   "language": "Python",
+   "stars": 2,
+   "created": "2026-11-04",
+   "updated": "2026-11-21",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/mgsportableops-1.webp",
+     "w": 648,
+     "h": 199,
+     "alt": "Metal Gear Solid: Portable Ops Recomp banner"
+    }
+   ]
+  },
+  {
+   "id": "BFBC2-Recomp",
+   "type": "recomp",
+   "title": "Battlefield: Bad Company 2",
+   "subtitle": "Xbox 360 recompilation for PC",
+   "blurb": "Build the Xbox 360 version as a native PC program from your own disc image, with controller support and mouse and keyboard mapped on top. Built on ReXGlue.",
+   "tags": [
+    "Xbox 360",
+    "ReXGlue",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/BFBC2-Recomp",
+   "language": "C++",
+   "stars": 5,
+   "created": "2026-12-01",
+   "updated": "2026-12-01",
+   "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/Tzeentchnet/BFBC2-Recomp/releases/tag/v0.1.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "Macross-VFX2-Recomp",
+   "type": "recomp",
+   "title": "Macross VF-X2",
+   "subtitle": "PlayStation recompilation for PC",
+   "blurb": "Run the Japanese release on PC with Vulkan, 4x resolution, fast loading and English localization tooling. Work in progress: it reaches 3D gameplay, but full-game compatibility is not claimed.",
+   "tags": [
+    "PlayStation",
+    "Vulkan",
+    "PGXP",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/Macross-VFX2-Recomp",
+   "language": "C++",
+   "stars": 5,
+   "created": "2026-11-05",
+   "updated": "2026-12-06",
+   "release": {
+    "tag": "v0.1.1",
+    "url": "https://github.com/Tzeentchnet/Macross-VFX2-Recomp/releases/tag/v0.1.1"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "SDF_Macross",
+   "type": "recomp",
+   "title": "Chou Jikuu Yousai Macross",
+   "subtitle": "PS2 recompilation for Windows",
+   "blurb": "Drop your own Japanese disc image on the program to build and start the game natively with a Vulkan renderer. This is a research-stage project with known compatibility limits.",
+   "tags": [
+    "PS2",
+    "Windows",
+    "Vulkan",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/SDF_Macross",
+   "language": "Odin",
+   "stars": 7,
+   "created": "2026-11-16",
+   "updated": "2026-12-05",
+   "release": {
+    "tag": "v0.1.3",
+    "url": "https://github.com/Tzeentchnet/SDF_Macross/releases/tag/v0.1.3"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "DisneyPrincess-Recomp",
+   "type": "recomp",
+   "title": "Disney Princess: Enchanted Journey",
+   "subtitle": "PS2 recompilation for PC",
+   "blurb": "Build a PC version from your own USA disc. Work in progress: a new game reaches free roam and Belle Chapter 1 plays at 30 fps, with audio issues still open.",
+   "tags": [
+    "PS2",
+    "PS2Recomp",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/DisneyPrincess-Recomp",
+   "language": "C++",
+   "stars": 0,
+   "created": "2026-11-22",
+   "updated": "2026-12-14",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "StrawberryRE",
+   "type": "recomp",
+   "title": "Strawberry Shortcake: The Sweet Dreams Game",
+   "subtitle": "Engine reimplementation for Windows",
+   "blurb": "Install and run the original 2007 PC game on Windows 11 from your own disc. The new engine meant to replace the original is available as a preview.",
+   "tags": [
+    "Windows",
+    "Direct3D 11",
+    "Vulkan",
+    "Reverse engineering"
+   ],
+   "url": "https://github.com/Tzeentchnet/StrawberryRE",
+   "language": "C",
+   "stars": 1,
+   "created": "2026-12-03",
+   "updated": "2026-12-24",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "Starflight",
+   "type": "recomp",
+   "title": "Starflight",
+   "subtitle": "Sega Genesis recompilation for Apple Silicon",
+   "blurb": "Explore early native recompilation work using your own ROM. Tested paths cover starport launch, orbit, a planetary landing and the return to orbit.",
+   "tags": [
+    "Sega Genesis",
+    "Apple Silicon",
+    "macOS",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/Starflight",
+   "language": "CMake",
+   "stars": 0,
+   "created": "2026-10-15",
+   "updated": "2026-11-21",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "metal-slug-apple-silicon",
+   "type": "recomp",
+   "title": "Metal Slug",
+   "subtitle": "Neo Geo recompilation for Apple Silicon",
+   "blurb": "Build and play Metal Slug as a native macOS 13+ app from your own verified MAME ROM set, with a dedicated Metal renderer.",
+   "tags": [
+    "Neo Geo",
+    "Apple Silicon",
+    "macOS",
+    "Metal",
+    "SDL3"
+   ],
+   "url": "https://github.com/Tzeentchnet/metal-slug-apple-silicon",
+   "language": "C",
+   "stars": 0,
+   "created": "2026-10-17",
+   "updated": "2026-11-21",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "metal-slug-x-apple-silicon",
+   "type": "recomp",
+   "title": "Metal Slug X",
+   "subtitle": "Neo Geo recompilation for Apple Silicon",
+   "blurb": "Build and play Metal Slug X as a native macOS 13+ app from your own verified MAME ROM set, with a dedicated Metal renderer.",
+   "tags": [
+    "Neo Geo",
+    "Apple Silicon",
+    "macOS",
+    "Metal",
+    "SDL3"
+   ],
+   "url": "https://github.com/Tzeentchnet/metal-slug-x-apple-silicon",
+   "language": "C",
+   "stars": 3,
+   "created": "2026-10-16",
+   "updated": "2026-11-21",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "FastDOOM-IRIX",
+   "type": "recomp",
+   "title": "FastDoom for SGI IRIX",
+   "subtitle": "FastDoom port for IRIX 6.5",
+   "blurb": "Run FastDoom on IRIX 6.5 with Doom-compatible IWADs to test graphics in the IRIS emulator. Experimental and early in development; music is not implemented.",
+   "tags": [
+    "IRIX",
+    "MIPS",
+    "IRIS emulator",
+    "Doom"
+   ],
+   "url": "https://github.com/Tzeentchnet/FastDOOM-IRIX",
+   "language": "C",
+   "stars": 1,
+   "created": "2026-11-17",
+   "updated": "2026-12-12",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/fastdoom-irix-1.webp",
+     "w": 437,
+     "h": 293,
+     "alt": "FastDoom running on IRIX"
+    }
+   ]
+  },
+  {
+   "id": "AC-Xi-Windows-Native-Recompilation",
+   "type": "recomp",
+   "title": "Ace Combat Xi: Skies of Incursion",
+   "subtitle": "iOS recompilation for Windows",
+   "blurb": "Build and play the iOS game on Windows x64 from your own 1.1.3 IPA. This fork has no release of its own, so its changes require building from source.",
+   "tags": [
+    "iOS",
+    "Windows",
+    "Vulkan",
+    "ANGLE",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/AC-Xi-Windows-Native-Recompilation",
+   "language": "Rust",
+   "stars": 0,
+   "created": "2026-12-05",
+   "updated": "2026-12-06",
+   "release": null,
+   "forkOf": {
+    "name": "uzir1127/AC-Xi-Windows-Native-Recompilation",
+    "url": "https://github.com/uzir1127/AC-Xi-Windows-Native-Recompilation"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BloodWake-AppleSilicon",
+   "type": "recomp",
+   "title": "Blood Wake",
+   "subtitle": "Xbox recompilation for Apple Silicon",
+   "blurb": "Build and play Blood Wake on a Mac from your own North American disc, with a Metal renderer. This is a development build: gamepads do not work yet.",
+   "tags": [
+    "Xbox",
+    "Apple Silicon",
+    "macOS",
+    "Metal"
+   ],
+   "url": "https://github.com/Tzeentchnet/BloodWake-AppleSilicon",
+   "language": "C",
+   "stars": 1,
+   "created": "2026-10-29",
+   "updated": "2026-12-25",
+   "release": null,
+   "forkOf": {
+    "name": "minimalice92/bloodwake-recomp",
+    "url": "https://github.com/minimalice92/bloodwake-recomp"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "MechAssault2-AppleSilicon",
+   "type": "recomp",
+   "title": "MechAssault 2: Lone Wolf",
+   "subtitle": "Xbox recompilation for Apple Silicon",
+   "blurb": "Build a native Mac version from a dump of your own US disc, with a Metal renderer. Work in progress for developers, with no app, installer or release.",
+   "tags": [
+    "Xbox",
+    "Apple Silicon",
+    "macOS",
+    "Metal"
+   ],
+   "url": "https://github.com/Tzeentchnet/MechAssault2-AppleSilicon",
+   "language": "C",
+   "stars": 0,
+   "created": "2026-11-21",
+   "updated": "2026-12-25",
+   "release": null,
+   "forkOf": {
+    "name": "Mazillion/MechAssault2-PC-Recomp",
+    "url": "https://github.com/Mazillion/MechAssault2-PC-Recomp"
+   },
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/mechassault2-applesilicon-1.webp",
+     "w": 1280,
+     "h": 533,
+     "alt": "MechAssault 2 for Apple Silicon banner"
+    }
+   ]
+  },
+  {
+   "id": "GRFS-AppleSilicon",
+   "type": "recomp",
+   "title": "Ghost Recon Future Soldier",
+   "subtitle": "Xbox 360 recompilation for Apple Silicon",
+   "blurb": "Install from your own ISO with a native macOS launcher, then play Campaign, Gunsmith and Guerrilla or join online PvP and co-op rooms. Shader compilation can still cause stutters.",
+   "tags": [
+    "Xbox 360",
+    "Apple Silicon",
+    "macOS",
+    "Metal"
+   ],
+   "url": "https://github.com/Tzeentchnet/GRFS-AppleSilicon",
+   "language": "Swift",
+   "stars": 0,
+   "created": "2026-11-03",
+   "updated": "2026-12-24",
+   "release": null,
+   "forkOf": {
+    "name": "alex-stampede/GRFS-Recomp",
+    "url": "https://github.com/alex-stampede/GRFS-Recomp"
+   },
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/grfs-applesilicon-1.webp",
+     "w": 1280,
+     "h": 832,
+     "alt": "Ghost Recon Future Soldier campaign"
+    },
+    {
+     "src": "assets/img/grfs-applesilicon-2.webp",
+     "w": 1280,
+     "h": 832,
+     "alt": "Ghost Recon Future Soldier Guerrilla mode"
+    }
+   ]
+  },
+  {
+   "id": "psp-recomp",
+   "type": "recomp",
+   "title": "PSP Static Recompiler",
+   "subtitle": "PSP recompilation toolkit and runtime",
+   "blurb": "Translate a PSP game's executable into C, link it with a native runtime and compile it for Windows or Apple Silicon. Used by the Killzone: Liberation and Metal Gear Acid recomps.",
+   "tags": [
+    "PSP",
+    "Windows",
+    "Apple Silicon",
+    "Direct3D 12",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/psp-recomp",
+   "language": "C",
+   "stars": 1,
+   "created": "2026-10-19",
+   "updated": "2026-12-02",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "vitarecomp",
+   "type": "recomp",
+   "title": "vitarecomp",
+   "subtitle": "PS Vita static recompilation toolkit",
+   "blurb": "Use the analysis tools, recompiler and runtime to translate PlayStation Vita games from ARM into native C. Bring your own dump; no game data is included.",
+   "tags": [
+    "PS Vita",
+    "ARM",
+    "Static recompilation"
+   ],
+   "url": "https://github.com/Tzeentchnet/vitarecomp",
+   "language": "C",
+   "stars": 0,
+   "created": "2026-10-25",
+   "updated": "2026-10-27",
+   "release": null,
+   "forkOf": {
+    "name": "sp00nznet/vitarecomp",
+    "url": "https://github.com/sp00nznet/vitarecomp"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BC2_Blender",
+   "type": "blender",
+   "title": "Battlefield: Bad Company 2",
+   "subtitle": "Frostbite 1 importer for Blender",
+   "blurb": "Browse game archives and import meshes, textures, characters, vehicles and maps from Bad Company 2 and Battlefield 1943. Support varies by asset and platform.",
+   "tags": [
+    "Blender 5.2",
+    "Frostbite",
+    "Xbox 360",
+    "Windows"
+   ],
+   "url": "https://github.com/Tzeentchnet/BC2_Blender",
+   "language": "Python",
+   "stars": 4,
+   "created": "2026-11-01",
+   "updated": "2026-12-22",
+   "release": {
+    "tag": "v0.9.0",
+    "url": "https://github.com/Tzeentchnet/BC2_Blender/releases/tag/v0.9.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "Battlefield-Refractor-Blender",
+   "type": "blender",
+   "title": "Battlefield Refractor",
+   "subtitle": "Refractor 2 asset toolset for Blender",
+   "blurb": "Import, edit and export assets and maps from Battlefield 2, Battlefield 2142 and other Refractor 2 games. In active development, so back up production assets first.",
+   "tags": [
+    "Blender 5.2",
+    "Refractor 2",
+    "Battlefield 2",
+    "Battlefield 2142"
+   ],
+   "url": "https://github.com/Tzeentchnet/Battlefield-Refractor-Blender",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-11-18",
+   "updated": "2026-11-19",
+   "release": {
+    "tag": "0.21.0",
+    "url": "https://github.com/Tzeentchnet/Battlefield-Refractor-Blender/releases/tag/0.21.0"
+   },
+   "forkOf": {
+    "name": "marekzajac97/bf2-blender",
+    "url": "https://github.com/marekzajac97/bf2-blender"
+   },
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/battlefield-refractor-blender-1.webp",
+     "w": 960,
+     "h": 720,
+     "alt": "FAAV jeep vehicle"
+    },
+    {
+     "src": "assets/img/battlefield-refractor-blender-2.webp",
+     "w": 960,
+     "h": 720,
+     "alt": "Battlefield 2142 PAC assault rifle"
+    },
+    {
+     "src": "assets/img/battlefield-refractor-blender-3.webp",
+     "w": 960,
+     "h": 720,
+     "alt": "US light soldier character"
+    }
+   ]
+  },
+  {
+   "id": "Blender_XSI",
+   "type": "blender",
+   "title": "Autodesk Softimage",
+   "subtitle": "XSI, SCN and EMDL importer for Blender",
+   "blurb": "Import Softimage scenes and models with materials, skeletons, skinning and animation, without needing Softimage installed.",
+   "tags": [
+    "Blender 5.2",
+    "Softimage",
+    "dotXSI"
+   ],
+   "url": "https://github.com/Tzeentchnet/Blender_XSI",
+   "language": "Python",
+   "stars": 2,
+   "created": "2026-11-16",
+   "updated": "2026-11-21",
+   "release": {
+    "tag": "v0.3.0",
+    "url": "https://github.com/Tzeentchnet/Blender_XSI/releases/tag/v0.3.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/blender_xsi-1.webp",
+     "w": 720,
+     "h": 900,
+     "alt": "Legacy dog model in a pose"
+    }
+   ]
+  },
+  {
+   "id": "BlenderLight",
+   "type": "blender",
+   "title": "BlenderLight",
+   "subtitle": "LightWave object importer for Blender",
+   "blurb": "Import LightWave LWOB, LWO2 and LWO3 objects with layers, materials, UVs, weight maps and morphs. LWO3 support covers commonly used geometry and material portions.",
+   "tags": [
+    "Blender 5.2",
+    "LightWave",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/BlenderLight",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-16",
+   "updated": "2026-12-12",
+   "release": {
+    "tag": "v2.0.0",
+    "url": "https://github.com/Tzeentchnet/BlenderLight/releases/tag/v2.0.0"
+   },
+   "forkOf": {
+    "name": "nangtani/blender-import-lwo",
+    "url": "https://github.com/nangtani/blender-import-lwo"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BlenderMax",
+   "type": "blender",
+   "title": "BlenderMax",
+   "subtitle": "3ds Max scene importer for Blender",
+   "blurb": "Open Autodesk 3ds Max .max files in Blender with geometry, splines, materials, layers and animation, without a 3ds Max installation.",
+   "tags": [
+    "Blender 5.2",
+    "3ds Max",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/BlenderMax",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-11-16",
+   "updated": "2026-12-05",
+   "release": {
+    "tag": "v2.3.0",
+    "url": "https://github.com/Tzeentchnet/BlenderMax/releases/tag/v2.3.0"
+   },
+   "forkOf": {
+    "name": "nrgsille76/io_scene_max",
+    "url": "https://github.com/nrgsille76/io_scene_max"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "Blender-v5-DAE-Importer-Add-on",
+   "type": "blender",
+   "title": "Simple COLLADA",
+   "subtitle": "DAE importer and exporter for Blender",
+   "blurb": "Import and export .dae files in Blender 5, where official support was removed. Handles hierarchies, materials, armatures, animation, cameras and lights.",
+   "tags": [
+    "Blender 5",
+    "COLLADA",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/Blender-v5-DAE-Importer-Add-on",
+   "language": "Python",
+   "stars": 4,
+   "created": "2026-04-19",
+   "updated": "2026-11-23",
+   "release": {
+    "tag": "2.1.1",
+    "url": "https://github.com/Tzeentchnet/Blender-v5-DAE-Importer-Add-on/releases/tag/2.1.1"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BlenderGIS_HyperEdition",
+   "type": "blender",
+   "title": "BlenderGIS Hyper Edition",
+   "subtitle": "Geospatial data extension for Blender",
+   "blurb": "Import, create and manage geospatial data in Blender 5.0 to 5.2 on Windows x64. An independently maintained fork of BlenderGIS.",
+   "tags": [
+    "Blender 5",
+    "GIS",
+    "Windows"
+   ],
+   "url": "https://github.com/Tzeentchnet/BlenderGIS_HyperEdition",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-07-16",
+   "updated": "2026-07-16",
+   "release": {
+    "tag": "v3.0.0",
+    "url": "https://github.com/Tzeentchnet/BlenderGIS_HyperEdition/releases/tag/v3.0.0"
+   },
+   "forkOf": {
+    "name": "domlysz/BlenderGIS",
+    "url": "https://github.com/domlysz/BlenderGIS"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BlenderTools",
+   "type": "blender",
+   "title": "Blender Tools",
+   "subtitle": "Blender to Unreal Engine add-ons",
+   "blurb": "Use Send to Unreal and UE to Rigify in game workflows between Blender and Unreal. The upgrade to Blender 5.x and Unreal Engine 5.7 is a work in progress.",
+   "tags": [
+    "Blender 5",
+    "Unreal Engine 5.7",
+    "Rigify"
+   ],
+   "url": "https://github.com/Tzeentchnet/BlenderTools",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-05-17",
+   "updated": "2026-05-17",
+   "release": {
+    "tag": "20260517231038",
+    "url": "https://github.com/Tzeentchnet/BlenderTools/releases/tag/20260517231038"
+   },
+   "forkOf": {
+    "name": "poly-hammer/BlenderTools",
+    "url": "https://github.com/poly-hammer/BlenderTools"
+   },
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/blendertools-1.webp",
+     "w": 799,
+     "h": 493,
+     "alt": "UE to Rigify screenshot"
+    }
+   ]
+  },
+  {
+   "id": "TexTools-Blender",
+   "type": "blender",
+   "title": "TexTools",
+   "subtitle": "UV and texture tools for Blender",
+   "blurb": "Align, rectify, sort and randomize UV layouts, bake textures, manage texel density and work with Color IDs in Blender 5 and later.",
+   "tags": [
+    "Blender 5",
+    "UV tools",
+    "Texture baking"
+   ],
+   "url": "https://github.com/Tzeentchnet/TexTools-Blender",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-05-18",
+   "updated": "2026-05-18",
+   "release": {
+    "tag": "v1.6.2",
+    "url": "https://github.com/Tzeentchnet/TexTools-Blender/releases/tag/v1.6.2"
+   },
+   "forkOf": {
+    "name": "franMarz/TexTools-Blender",
+    "url": "https://github.com/franMarz/TexTools-Blender"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "BruteForce-Blender",
+   "type": "blender",
+   "title": "Brute Force",
+   "subtitle": "Xbox asset importer for Blender",
+   "blurb": "Browse your own disc image and import models, materials, textures, animations, maps and collision into Blender without extracting files.",
+   "tags": [
+    "Blender 5.2",
+    "Xbox"
+   ],
+   "url": "https://github.com/Tzeentchnet/BruteForce-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-12-04",
+   "updated": "2026-12-04",
+   "release": {
+    "tag": "v0.4.0",
+    "url": "https://github.com/Tzeentchnet/BruteForce-Blender/releases/tag/v0.4.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/bruteforce-blender-1.webp",
+     "w": 960,
+     "h": 720,
+     "alt": "Brute Force prop model"
+    }
+   ]
+  },
+  {
+   "id": "Chromehounds-Blender",
+   "type": "blender",
+   "title": "Chromehounds",
+   "subtitle": "Xbox 360 asset importer for Blender",
+   "blurb": "Import HOUND parts, characters, props, animations and levels from an ISO or extracted game folder, and combine parts into assemblies.",
+   "tags": [
+    "Blender 5.2",
+    "Xbox 360",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/Chromehounds-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-18",
+   "updated": "2026-11-18",
+   "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/Tzeentchnet/Chromehounds-Blender/releases/tag/v0.1.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/chromehounds-blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Animated Chromehounds character"
+    },
+    {
+     "src": "assets/img/chromehounds-blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "HOUND socket assembly"
+    }
+   ]
+  },
+  {
+   "id": "CrimsonSkies-Blender",
+   "type": "blender",
+   "title": "Crimson Skies",
+   "subtitle": "PC and Xbox importer for Blender",
+   "blurb": "Import aircraft, materials, animations and levels from Crimson Skies on PC and High Road to Revenge on Xbox, using your own copies of the games.",
+   "tags": [
+    "Blender 5.2",
+    "Xbox",
+    "Windows"
+   ],
+   "url": "https://github.com/Tzeentchnet/CrimsonSkies-Blender",
+   "language": "Python",
+   "stars": 3,
+   "created": "2026-11-23",
+   "updated": "2026-12-22",
+   "release": {
+    "tag": "v1.4.0",
+    "url": "https://github.com/Tzeentchnet/CrimsonSkies-Blender/releases/tag/v1.4.0"
+   },
+   "forkOf": null,
+   "featured": 6,
+   "images": [
+    {
+     "src": "assets/img/crimsonskies-blender-1.webp",
+     "w": 1280,
+     "h": 829,
+     "alt": "Crimson Skies PC import"
+    },
+    {
+     "src": "assets/img/crimsonskies-blender-2.webp",
+     "w": 1280,
+     "h": 707,
+     "alt": "Crimson Skies Xbox level import"
+    },
+    {
+     "src": "assets/img/crimsonskies-blender-3.webp",
+     "w": 1140,
+     "h": 841,
+     "alt": "Crimson Skies Xbox import"
+    },
+    {
+     "src": "assets/img/crimsonskies-blender-4.webp",
+     "w": 1280,
+     "h": 837,
+     "alt": "Crimson Skies PC level import"
+    }
+   ]
+  },
+  {
+   "id": "CryBlend",
+   "type": "blender",
+   "title": "CryBlend",
+   "subtitle": "CryEngine asset importer for Blender",
+   "blurb": "Import CryEngine and Star Citizen geometry, skinned characters, animation, materials and morph targets with no external converter. Work in progress.",
+   "tags": [
+    "Blender 5",
+    "CryEngine",
+    "Star Citizen",
+    "Crysis"
+   ],
+   "url": "https://github.com/Tzeentchnet/CryBlend",
+   "language": "Python",
+   "stars": 2,
+   "created": "2026-04-19",
+   "updated": "2026-05-22",
+   "release": {
+    "tag": "0.1.6",
+    "url": "https://github.com/Tzeentchnet/CryBlend/releases/tag/0.1.6"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "DBZBR-Blender",
+   "type": "blender",
+   "title": "Dragon Ball Zenkai Battle Royale",
+   "subtitle": "Arcade asset importer for Blender",
+   "blurb": "Import characters, costumes, animations and stages straight from the Namco System 357 game's compressed packs, and read the format documentation.",
+   "tags": [
+    "Blender 5.2",
+    "Namco System 357",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/DBZBR-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-12-02",
+   "updated": "2026-12-02",
+   "release": {
+    "tag": "v1.0.0",
+    "url": "https://github.com/Tzeentchnet/DBZBR-Blender/releases/tag/v1.0.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/dbzbr-blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Overview of map 10"
+    },
+    {
+     "src": "assets/img/dbzbr-blender-2.webp",
+     "w": 800,
+     "h": 800,
+     "alt": "Animated Goku model in costume 1"
+    }
+   ]
+  },
+  {
+   "id": "DXHR-Blender",
+   "type": "blender",
+   "title": "Deus Ex: Human Revolution",
+   "subtitle": "Director's Cut importer for Blender",
+   "blurb": "Import models, skeletons, animations, materials and levels directly from the game's archives or unpacked folders. Requires your own copy of the game.",
+   "tags": [
+    "Blender 5.2",
+    "Deus Ex"
+   ],
+   "url": "https://github.com/Tzeentchnet/DXHR-Blender",
+   "language": "Python",
+   "stars": 3,
+   "created": "2026-12-08",
+   "updated": "2026-12-24",
+   "release": {
+    "tag": "v1.0.15",
+    "url": "https://github.com/Tzeentchnet/DXHR-Blender/releases/tag/v1.0.15"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/dxhr-blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Floor turret model"
+    },
+    {
+     "src": "assets/img/dxhr-blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Barrett character model"
+    },
+    {
+     "src": "assets/img/dxhr-blender-3.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Combat rifle model"
+    },
+    {
+     "src": "assets/img/dxhr-blender-4.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Adam's apartment level, section A"
+    }
+   ]
+  },
+  {
+   "id": "G-Police-Blender",
+   "type": "blender",
+   "title": "G-Police",
+   "subtitle": "PlayStation and PC importer for Blender",
+   "blurb": "Catalog and import geometry and textures from your own PlayStation or Windows copy of G-Police, and export selected XA audio.",
+   "tags": [
+    "Blender 5.2",
+    "PlayStation",
+    "Windows"
+   ],
+   "url": "https://github.com/Tzeentchnet/G-Police-Blender",
+   "language": "Python",
+   "stars": 4,
+   "created": "2026-11-04",
+   "updated": "2026-11-19",
+   "release": {
+    "tag": "v0.4.0",
+    "url": "https://github.com/Tzeentchnet/G-Police-Blender/releases/tag/v0.4.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/g-police-blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Preview of G-Police textures and materials"
+    },
+    {
+     "src": "assets/img/g-police-blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Preview of representative G-Police assets"
+    }
+   ]
+  },
+  {
+   "id": "GRFS-Blender",
+   "type": "blender",
+   "title": "Ghost Recon Future Soldier",
+   "subtitle": "Xbox 360 asset importer for Blender",
+   "blurb": "Scan your own game data and import models, textures, rigs, animations and levels. Assets added by DLC or Title Update 3 are not imported.",
+   "tags": [
+    "Blender 5.2",
+    "Xbox 360"
+   ],
+   "url": "https://github.com/Tzeentchnet/GRFS-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-26",
+   "updated": "2026-12-25",
+   "release": {
+    "tag": "v0.4.1",
+    "url": "https://github.com/Tzeentchnet/GRFS-Blender/releases/tag/v0.4.1"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "GundamBreaker-Blender",
+   "type": "blender",
+   "title": "Gundam Breaker",
+   "subtitle": "PS3 and Vita importer for Blender",
+   "blurb": "Import models, skeletons, materials and textures from Gundam Breaker (PS3) and Gundam Breaker 3 (Vita), plus PS3 animations.",
+   "tags": [
+    "Blender 5.2",
+    "PS3",
+    "PS Vita",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/GundamBreaker-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-19",
+   "updated": "2026-11-19",
+   "release": {
+    "tag": "v0.2.0",
+    "url": "https://github.com/Tzeentchnet/GundamBreaker-Blender/releases/tag/v0.2.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/gundambreaker-blender-1.webp",
+     "w": 1024,
+     "h": 1024,
+     "alt": "Animation and material preview of model chr4175"
+    }
+   ]
+  },
+  {
+   "id": "Insomniac_Blender",
+   "type": "blender",
+   "title": "Insomniac Asset IO",
+   "subtitle": "Resistance and Ratchet importer for Blender",
+   "blurb": "Import models, materials, animations and levels from Resistance 1 to 3 and Ratchet & Clank Future: Tools of Destruction. Resistance: Burning Skies support is experimental.",
+   "tags": [
+    "Blender 5.2",
+    "PS3",
+    "PS Vita"
+   ],
+   "url": "https://github.com/Tzeentchnet/Insomniac_Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-12",
+   "updated": "2026-11-27",
+   "release": {
+    "tag": "v0.7.9",
+    "url": "https://github.com/Tzeentchnet/Insomniac_Blender/releases/tag/v0.7.9"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "JStars-Blender",
+   "type": "blender",
+   "title": "J-Stars Victory VS+",
+   "subtitle": "PS3 asset importer for Blender",
+   "blurb": "Scan your own disc image, then import characters, skeletons, motions, materials and stages from a sidebar panel.",
+   "tags": [
+    "Blender 5.2",
+    "PS3"
+   ],
+   "url": "https://github.com/Tzeentchnet/JStars-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-24",
+   "updated": "2026-11-24",
+   "release": {
+    "tag": "v1.0.2",
+    "url": "https://github.com/Tzeentchnet/JStars-Blender/releases/tag/v1.0.2"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/jstars-blender-1.webp",
+     "w": 1280,
+     "h": 730,
+     "alt": "Imported Soul Society stage"
+    }
+   ]
+  },
+  {
+   "id": "Killzone-Blender-Importer",
+   "type": "blender",
+   "title": "Killzone Asset Tools",
+   "subtitle": "Killzone importer for Blender",
+   "blurb": "Browse, inspect and import Killzone maps, models, weapons and textures. Native game formats are read-only, so edits cannot be written back.",
+   "tags": [
+    "Blender 5.2",
+    "Killzone"
+   ],
+   "url": "https://github.com/Tzeentchnet/Killzone-Blender-Importer",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-10-22",
+   "updated": "2026-12-23",
+   "release": {
+    "tag": "v0.16.0",
+    "url": "https://github.com/Tzeentchnet/Killzone-Blender-Importer/releases/tag/v0.16.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/killzone-blender-importer-1.webp",
+     "w": 1280,
+     "h": 683,
+     "alt": "Imported Helghast Assault HQ map"
+    },
+    {
+     "src": "assets/img/killzone-blender-importer-2.webp",
+     "w": 1280,
+     "h": 819,
+     "alt": "Imported hovertank model"
+    }
+   ]
+  },
+  {
+   "id": "Killzone2_Blender",
+   "type": "blender",
+   "title": "Killzone 2",
+   "subtitle": "PS3 asset importer for Blender",
+   "blurb": "Import models, textured maps, rigs and animations from the US retail release, and read reverse-engineered notes on its file formats.",
+   "tags": [
+    "Blender 5.2",
+    "PS3",
+    "Killzone"
+   ],
+   "url": "https://github.com/Tzeentchnet/Killzone2_Blender",
+   "language": "Python",
+   "stars": 2,
+   "created": "2026-10-25",
+   "updated": "2026-11-15",
+   "release": {
+    "tag": "v0.5.14",
+    "url": "https://github.com/Tzeentchnet/Killzone2_Blender/releases/tag/v0.5.14"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/killzone2_blender-1.webp",
+     "w": 1280,
+     "h": 571,
+     "alt": "Killzone 2 map imported in Blender"
+    },
+    {
+     "src": "assets/img/killzone2_blender-2.webp",
+     "w": 1248,
+     "h": 805,
+     "alt": "Killzone 2 rigged models in Blender"
+    }
+   ]
+  },
+  {
+   "id": "KillzoneLiberation-Blender",
+   "type": "blender",
+   "title": "Killzone: Liberation",
+   "subtitle": "PSP asset importer for Blender",
+   "blurb": "Import whole levels, static and skinned models, materials and textures from your own UMD image or extracted .core lumps.",
+   "tags": [
+    "Blender 5.2",
+    "PSP",
+    "Killzone"
+   ],
+   "url": "https://github.com/Tzeentchnet/KillzoneLiberation-Blender",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-11-02",
+   "updated": "2026-11-15",
+   "release": {
+    "tag": "v1.1.1",
+    "url": "https://github.com/Tzeentchnet/KillzoneLiberation-Blender/releases/tag/v1.1.1"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/killzoneliberation-blender-1.webp",
+     "w": 960,
+     "h": 540,
+     "alt": "Close view of map c1m1"
+    },
+    {
+     "src": "assets/img/killzoneliberation-blender-2.webp",
+     "w": 960,
+     "h": 540,
+     "alt": "Docks map"
+    }
+   ]
+  },
+  {
+   "id": "Macross-SDF-Blender",
+   "type": "blender",
+   "title": "Chou Jikuu Yousai Macross",
+   "subtitle": "PS2 asset importer for Blender",
+   "blurb": "Import models, textures, stages, skeletal motions and Valkyrie transformations from your own Japanese disc image or extracted files.",
+   "tags": [
+    "Blender 5.2",
+    "PS2",
+    "Macross"
+   ],
+   "url": "https://github.com/Tzeentchnet/Macross-SDF-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-17",
+   "updated": "2026-11-17",
+   "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/Tzeentchnet/Macross-SDF-Blender/releases/tag/v0.1.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/macross-sdf-blender-1.webp",
+     "w": 768,
+     "h": 768,
+     "alt": "Front view of the Queadluun-Rau"
+    },
+    {
+     "src": "assets/img/macross-sdf-blender-2.webp",
+     "w": 768,
+     "h": 768,
+     "alt": "Macross City stage"
+    }
+   ]
+  },
+  {
+   "id": "Macross-VFX2-Blender",
+   "type": "blender",
+   "title": "Macross VF-X2",
+   "subtitle": "PlayStation model importer for Blender",
+   "blurb": "Import TMD and MOD models with TIM and TIX textures from files extracted from your own copy of the game.",
+   "tags": [
+    "Blender 5.2",
+    "PlayStation",
+    "Macross"
+   ],
+   "url": "https://github.com/Tzeentchnet/Macross-VFX2-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-05",
+   "updated": "2026-11-05",
+   "release": {
+    "tag": "v1.0.0",
+    "url": "https://github.com/Tzeentchnet/Macross-VFX2-Blender/releases/tag/v1.0.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/macross-vfx2-blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "VF-11 MOD model"
+    },
+    {
+     "src": "assets/img/macross-vfx2-blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Enemy 042 TMD model"
+    }
+   ]
+  },
+  {
+   "id": "MAG-Blender",
+   "type": "blender",
+   "title": "MAG",
+   "subtitle": "PS3 asset importer for Blender",
+   "blurb": "Browse your decrypted disc image and import characters, animations, weapons, vehicles, props and complete maps. Needs Blender 4.4 or newer.",
+   "tags": [
+    "Blender 4.4",
+    "Blender 5.2",
+    "PS3"
+   ],
+   "url": "https://github.com/Tzeentchnet/MAG-Blender",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-11-26",
+   "updated": "2026-11-26",
+   "release": {
+    "tag": "v1.1.0",
+    "url": "https://github.com/Tzeentchnet/MAG-Blender/releases/tag/v1.1.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/mag-blender-1.webp",
+     "w": 1280,
+     "h": 857,
+     "alt": "Kennicott map"
+    },
+    {
+     "src": "assets/img/mag-blender-2.webp",
+     "w": 900,
+     "h": 600,
+     "alt": "Cougar vehicle"
+    }
+   ]
+  },
+  {
+   "id": "ME3_Blender",
+   "type": "blender",
+   "title": "Mass Explorer",
+   "subtitle": "Mass Effect importer for Blender",
+   "blurb": "Import levels, characters, animations, cutscenes and conversations from Mass Effect Legendary Edition and the 2012 Mass Effect 3, without external tools.",
+   "tags": [
+    "Blender 5.2",
+    "Mass Effect",
+    "NumPy"
+   ],
+   "url": "https://github.com/Tzeentchnet/ME3_Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-12-09",
+   "updated": "2026-12-13",
+   "release": {
+    "tag": "v1.4.0",
+    "url": "https://github.com/Tzeentchnet/ME3_Blender/releases/tag/v1.4.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "MechAssault2-Blender",
+   "type": "blender",
+   "title": "MechAssault 2: Lone Wolf",
+   "subtitle": "Xbox asset importer for Blender",
+   "blurb": "Import models, materials, skeletons, animations and full maps from Xbox disc images, .mgf archives or extracted files.",
+   "tags": [
+    "Blender 5.2",
+    "Xbox"
+   ],
+   "url": "https://github.com/Tzeentchnet/MechAssault2-Blender",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-11-24",
+   "updated": "2026-12-24",
+   "release": {
+    "tag": "v1.1.6",
+    "url": "https://github.com/Tzeentchnet/MechAssault2-Blender/releases/tag/v1.1.6"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/mechassault2-blender-1.webp",
+     "w": 1280,
+     "h": 872,
+     "alt": "Example MechAssault 2 map"
+    },
+    {
+     "src": "assets/img/mechassault2-blender-2.webp",
+     "w": 984,
+     "h": 1280,
+     "alt": "MechAssault 2 mech animation"
+    }
+   ]
+  },
+  {
+   "id": "MGS4_Blender",
+   "type": "blender",
+   "title": "Metal Gear Solid 4 Remastered",
+   "subtitle": "PC asset importer for Blender",
+   "blurb": "Import characters, props, levels and animations directly from the installed PC release, without running the game or any bundled executable.",
+   "tags": [
+    "Blender 5.2",
+    "Windows",
+    "Metal Gear Solid"
+   ],
+   "url": "https://github.com/Tzeentchnet/MGS4_Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-09",
+   "updated": "2026-12-23",
+   "release": {
+    "tag": "v1.6.0",
+    "url": "https://github.com/Tzeentchnet/MGS4_Blender/releases/tag/v1.6.0"
+   },
+   "forkOf": null,
+   "featured": 2,
+   "images": [
+    {
+     "src": "assets/img/mgs4_blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Metal Gear REX"
+    },
+    {
+     "src": "assets/img/mgs4_blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Level s01a10l"
+    },
+    {
+     "src": "assets/img/mgs4_blender-3.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Snake character animation"
+    },
+    {
+     "src": "assets/img/mgs4_blender-4.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Truck prop"
+    }
+   ]
+  },
+  {
+   "id": "NifBlend",
+   "type": "blender",
+   "title": "NifBlend",
+   "subtitle": "NIF and KF tools for Blender",
+   "blurb": "Import and export NIF and KF files for Bethesda game modding. Pre-alpha: import coverage is broader than export, and output is not guaranteed to be game-ready.",
+   "tags": [
+    "Blender 5",
+    "NIF",
+    "Bethesda",
+    "Modding"
+   ],
+   "url": "https://github.com/Tzeentchnet/NifBlend",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-04-22",
+   "updated": "2026-09-11",
+   "release": {
+    "tag": "0.3.0",
+    "url": "https://github.com/Tzeentchnet/NifBlend/releases/tag/0.3.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "OGStarfighter-Blender",
+   "type": "blender",
+   "title": "Star Wars: Starfighter and Jedi Starfighter",
+   "subtitle": "Europa Engine importer for Blender",
+   "blurb": "Import vehicles, materials, animations and complete levels from your own disc image, extracted disc folder or individual packages.",
+   "tags": [
+    "Blender 5.2",
+    "PS2",
+    "Star Wars"
+   ],
+   "url": "https://github.com/Tzeentchnet/OGStarfighter-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-12-21",
+   "updated": "2026-12-21",
+   "release": {
+    "tag": "v1.1.3",
+    "url": "https://github.com/Tzeentchnet/OGStarfighter-Blender/releases/tag/v1.1.3"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/ogstarfighter-blender-1.webp",
+     "w": 960,
+     "h": 720,
+     "alt": "N-1 Starfighter from Starfighter"
+    },
+    {
+     "src": "assets/img/ogstarfighter-blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Mountain level 06 from Jedi Starfighter"
+    },
+    {
+     "src": "assets/img/ogstarfighter-blender-3.webp",
+     "w": 960,
+     "h": 720,
+     "alt": "Havoc from Starfighter"
+    }
+   ]
+  },
+  {
+   "id": "OOTR_Blender",
+   "type": "blender",
+   "title": "Ocarina of Time Remake",
+   "subtitle": "Switch 2 asset importer for Blender",
+   "blurb": "Import models, skeletal animations, level placements and terrain from your own decrypted game dump. No game data or keys are included.",
+   "tags": [
+    "Blender 5.2",
+    "Switch 2",
+    "Zelda"
+   ],
+   "url": "https://github.com/Tzeentchnet/OOTR_Blender",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-11-07",
+   "updated": "2026-11-07",
+   "release": {
+    "tag": "v0.6.1",
+    "url": "https://github.com/Tzeentchnet/OOTR_Blender/releases/tag/v0.6.1"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "PortableOps-Blender",
+   "type": "blender",
+   "title": "Metal Gear Solid: Portable Ops",
+   "subtitle": "PSP asset importer for Blender",
+   "blurb": "Import characters, vehicles, weapons, props, stages and optional motions from files extracted from your own USA disc.",
+   "tags": [
+    "Blender 5.2",
+    "PSP",
+    "Metal Gear Solid"
+   ],
+   "url": "https://github.com/Tzeentchnet/PortableOps-Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-11-05",
+   "updated": "2026-11-05",
+   "release": {
+    "tag": "v1.0.0",
+    "url": "https://github.com/Tzeentchnet/PortableOps-Blender/releases/tag/v1.0.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/portableops-blender-1.webp",
+     "w": 900,
+     "h": 900,
+     "alt": "ZIL-131 vehicle from Portable Ops"
+    }
+   ]
+  },
+  {
+   "id": "QuakeBlend",
+   "type": "blender",
+   "title": "QuakeBlend",
+   "subtitle": "Quake and GoldSrc importer for Blender",
+   "blurb": "Import Quake 1, 2 and 3 maps and textures, plus GoldSrc BSP v30 levels, with entities as lights, cameras and empties.",
+   "tags": [
+    "Blender 5",
+    "Quake",
+    "GoldSrc"
+   ],
+   "url": "https://github.com/Tzeentchnet/QuakeBlend",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-04-19",
+   "updated": "2026-10-06",
+   "release": {
+    "tag": "v1.4.0",
+    "url": "https://github.com/Tzeentchnet/QuakeBlend/releases/tag/v1.4.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/quakeblend-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Imported Quake 3 BSP map"
+    }
+   ]
+  },
+  {
+   "id": "SourceIO-Forge",
+   "type": "blender",
+   "title": "SourceIO Forge",
+   "subtitle": "Source engine asset importer for Blender",
+   "blurb": "Import models, maps, materials, textures and animations from GoldSrc, Source and Source 2 games, and author static assets for CS2 and Source 1.",
+   "tags": [
+    "Blender 5.2",
+    "GoldSrc",
+    "Source",
+    "Source 2"
+   ],
+   "url": "https://github.com/Tzeentchnet/SourceIO-Forge",
+   "language": "Python",
+   "stars": 1,
+   "created": "2026-10-08",
+   "updated": "2026-11-16",
+   "release": {
+    "tag": "5.16.2-blender5.2",
+    "url": "https://github.com/Tzeentchnet/SourceIO-Forge/releases/tag/5.16.2-blender5.2"
+   },
+   "forkOf": {
+    "name": "REDxEYE/SourceIO",
+    "url": "https://github.com/REDxEYE/SourceIO"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "STO_Blender",
+   "type": "blender",
+   "title": "Star Trek Online",
+   "subtitle": "Game asset importer for Blender",
+   "blurb": "Browse your game installation and import ships, characters and whole zones, then change ship skins from a panel in Blender.",
+   "tags": [
+    "Blender 5.2",
+    "Star Trek Online"
+   ],
+   "url": "https://github.com/Tzeentchnet/STO_Blender",
+   "language": "Python",
+   "stars": 2,
+   "created": "2026-11-29",
+   "updated": "2026-12-25",
+   "release": {
+    "tag": "v1.7.0",
+    "url": "https://github.com/Tzeentchnet/STO_Blender/releases/tag/v1.7.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/sto_blender-1.webp",
+     "w": 1280,
+     "h": 800,
+     "alt": "Overview of layered Starfleet Academy zone"
+    },
+    {
+     "src": "assets/img/sto_blender-2.webp",
+     "w": 1100,
+     "h": 700,
+     "alt": "Sovereign-class ship"
+    }
+   ]
+  },
+  {
+   "id": "WowExport-Blender",
+   "type": "blender",
+   "title": "WowExport-Blender",
+   "subtitle": "World of Warcraft exporter for Blender",
+   "blurb": "Export World of Warcraft assets directly to .blend, or import models and map tiles with materials, foliage and liquids. An independent fork of wow.export.",
+   "tags": [
+    "Blender 5",
+    "World of Warcraft"
+   ],
+   "url": "https://github.com/Tzeentchnet/WowExport-Blender",
+   "language": "JavaScript",
+   "stars": 0,
+   "created": "2026-12-22",
+   "updated": "2026-12-25",
+   "release": {
+    "tag": "0.3.2",
+    "url": "https://github.com/Tzeentchnet/WowExport-Blender/releases/tag/0.3.2"
+   },
+   "forkOf": {
+    "name": "Kruithne/wow.export",
+    "url": "https://github.com/Kruithne/wow.export"
+   },
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "Swash-UnrealEngine",
+   "type": "unreal",
+   "title": "UnrealShore",
+   "subtitle": "Ocean and shore simulation for Unreal",
+   "blurb": "Simulate ocean waves, breaking surf, swash and wet, deformable sand on the GPU in real time, working with Unreal's Water and Landscape systems.",
+   "tags": [
+    "Unreal Engine 5.8",
+    "GPU simulation",
+    "Water"
+   ],
+   "url": "https://github.com/Tzeentchnet/Swash-UnrealEngine",
+   "language": "C++",
+   "stars": 6,
+   "created": "2026-12-19",
+   "updated": "2026-12-20",
+   "release": null,
+   "forkOf": {
+    "name": "Zicore/swash",
+    "url": "https://github.com/Zicore/swash"
+   },
+   "featured": 4,
+   "images": [
+    {
+     "src": "assets/img/swash-unrealengine-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Breaking wave and swash"
+    },
+    {
+     "src": "assets/img/swash-unrealengine-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Shoreline overview"
+    },
+    {
+     "src": "assets/img/swash-unrealengine-3.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Interactive sand channel"
+    },
+    {
+     "src": "assets/img/swash-unrealengine-4.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Offshore FFT waves to the horizon"
+    }
+   ]
+  },
+  {
+   "id": "UnrealTail",
+   "type": "unreal",
+   "title": "UnrealTail",
+   "subtitle": "Sky and weather system for Unreal",
+   "blurb": "Add a procedural sky, volumetric clouds, lightning and windshield rain, with six weather presets. An unofficial port of the tailfin project's system.",
+   "tags": [
+    "Unreal Engine 5.8",
+    "Volumetric clouds",
+    "Weather",
+    "HLSL"
+   ],
+   "url": "https://github.com/Tzeentchnet/UnrealTail",
+   "language": "C++",
+   "stars": 0,
+   "created": "2026-12-18",
+   "updated": "2026-12-18",
+   "release": null,
+   "forkOf": null,
+   "featured": 8,
+   "images": [
+    {
+     "src": "assets/img/unrealtail-1.webp",
+     "w": 888,
+     "h": 500,
+     "alt": "Clouds seen from above the deck"
+    },
+    {
+     "src": "assets/img/unrealtail-2.webp",
+     "w": 888,
+     "h": 500,
+     "alt": "Golden cumulus weather"
+    },
+    {
+     "src": "assets/img/unrealtail-3.webp",
+     "w": 888,
+     "h": 500,
+     "alt": "Clear sky weather"
+    },
+    {
+     "src": "assets/img/unrealtail-4.webp",
+     "w": 888,
+     "h": 500,
+     "alt": "Thunderstorm weather"
+    }
+   ]
+  },
+  {
+   "id": "SSFog",
+   "type": "unreal",
+   "title": "Screen Space Multiple Scattering",
+   "subtitle": "Fog scattering plugin for Unreal",
+   "blurb": "Diffuse bright lights softly through fog, mist and haze with a screen-space effect. Ported from the SSMS project for Unity, with a sample scene.",
+   "tags": [
+    "Unreal Engine 5.8",
+    "Fog",
+    "Post-processing"
+   ],
+   "url": "https://github.com/Tzeentchnet/SSFog",
+   "language": "C++",
+   "stars": 0,
+   "created": "2026-12-18",
+   "updated": "2026-12-25",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/ssfog-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Fog with SSMS"
+    },
+    {
+     "src": "assets/img/ssfog-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Height fog with SSMS"
+    }
+   ]
+  },
+  {
+   "id": "UnrealBanana",
+   "type": "unreal",
+   "title": "Unreal Banana",
+   "subtitle": "AI image generation plugin for Unreal",
+   "blurb": "Turn a viewport or prompt into images with Nano Banana models through Gemini, FAL.ai or Replicate. Experimental, and not yet verified against the live vendor APIs.",
+   "tags": [
+    "Unreal Engine 5.8",
+    "AI images",
+    "Gemini",
+    "FAL.ai",
+    "Replicate"
+   ],
+   "url": "https://github.com/Tzeentchnet/UnrealBanana",
+   "language": "C++",
+   "stars": 0,
+   "created": "2026-12-10",
+   "updated": "2026-12-10",
+   "release": {
+    "tag": "v0.3.0",
+    "url": "https://github.com/Tzeentchnet/UnrealBanana/releases/tag/v0.3.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "HL2Unreal",
+   "type": "unreal",
+   "title": "HL2 BSP Importer",
+   "subtitle": "Source map importer for Unreal",
+   "blurb": "Bring Half-Life 2 era .bsp maps into the Unreal editor as meshes, props and entity data, with optional materials and textures. BSP v21 and later is not supported.",
+   "tags": [
+    "Unreal Engine 5.7",
+    "Source",
+    "Half-Life 2"
+   ],
+   "url": "https://github.com/Tzeentchnet/HL2Unreal",
+   "language": "C++",
+   "stars": 3,
+   "created": "2025-09-07",
+   "updated": "2026-12-16",
+   "release": {
+    "tag": "1.0",
+    "url": "https://github.com/Tzeentchnet/HL2Unreal/releases/tag/1.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "guerrilla_py",
+   "type": "tool",
+   "title": "Guerrilla (Python)",
+   "subtitle": "Halo CE tag editor in Python",
+   "blurb": "Browse and edit Halo CE tags in a Python version of the Guerrilla editor, with no C++ build chain. Audio preview is currently Windows-only.",
+   "tags": [
+    "Halo CE",
+    "Python",
+    "Tkinter",
+    "Modding"
+   ],
+   "url": "https://github.com/Tzeentchnet/guerrilla_py",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-09-19",
+   "updated": "2026-09-19",
+   "release": {
+    "tag": "v1.0.0",
+    "url": "https://github.com/Tzeentchnet/guerrilla_py/releases/tag/v1.0.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "Haloscripts",
+   "type": "tool",
+   "title": "HaloScript Collection",
+   "subtitle": "Legacy scripts for Halo mapping",
+   "blurb": "Use a collection of .hsc scripts for multiplayer gametypes, scenario events and map utilities with the Halo Editing Kit or MCC mod tools.",
+   "tags": [
+    "Halo CE",
+    "Halo MCC",
+    "HaloScript",
+    "Modding"
+   ],
+   "url": "https://github.com/Tzeentchnet/Haloscripts",
+   "language": "Haskell",
+   "stars": 1,
+   "created": "2025-06-17",
+   "updated": "2026-03-31",
+   "release": null,
+   "forkOf": null,
+   "featured": null,
+   "images": []
+  },
+  {
+   "id": "pimp-my-gun-web",
+   "type": "tool",
+   "title": "Pimp My Gun",
+   "subtitle": "2D gun design editor for browsers",
+   "blurb": "Assemble stylized 2D guns from 894 parts, recolor and layer them, import your own parts and export to PNG. Runs in the browser without Flash.",
+   "tags": [
+    "Web",
+    "TypeScript",
+    "Fabric.js",
+    "Vite"
+   ],
+   "url": "https://github.com/Tzeentchnet/pimp-my-gun-web",
+   "language": "TypeScript",
+   "stars": 0,
+   "created": "2026-07-04",
+   "updated": "2026-07-04",
+   "release": {
+    "tag": "v0.1.0",
+    "url": "https://github.com/Tzeentchnet/pimp-my-gun-web/releases/tag/v0.1.0"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/pimp-my-gun-web-1.webp",
+     "w": 1097,
+     "h": 975,
+     "alt": "Screenshot of the Pimp My Gun web editor"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tzeentchnet: native ports, Blender importers and modding tools</title>
+<meta name="description" content="Static recompilations of old console games, Blender importers for game formats, Unreal Engine plugins and modding tools by Tzeentchnet. Search by game and go straight to the repository or release.">
+<link rel="canonical" href="https://tzeentchnet.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tzeentchnet">
+<meta property="og:url" content="https://tzeentchnet.github.io/">
+<meta property="og:title" content="Tzeentchnet: native ports, Blender importers and modding tools">
+<meta property="og:description" content="Find a native port or a Blender importer for your game, then go straight to the repository or release.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://tzeentchnet.github.io/assets/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tzeentchnet: native ports, Blender importers and modding tools">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14110f">
+<script>
+(function () {
+  var root = document.documentElement;
+  var theme = 'dark';
+  root.classList.add('js');
+  try { if (localStorage.getItem('theme') === 'light') theme = 'light'; } catch (e) {}
+  root.setAttribute('data-theme', theme);
+  if (theme === 'light') document.querySelector('meta[name="theme-color"]').content = '#f6f2ec';
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffb98c' d='M16 2 29 9 16 16 3 9z'/%3E%3Cpath fill='%23e0703a' d='M3 9l13 7v14L3 23z'/%3E%3Cpath fill='%238a3a17' d='M29 9 16 16v14l13-7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="preload" href="data/projects.json" as="fetch" crossorigin>
+<script type="module" src="app.js" onerror="document.documentElement.classList.add('failed')"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="name" href="./">Tzeentchnet</a>
+    <nav class="type-nav" id="type-nav" aria-label="Project types"></nav>
+    <div class="header-end">
+      <a class="header-link" href="https://github.com/Tzeentchnet" rel="noopener">GitHub</a>
+      <button class="theme-toggle needs-js" id="theme-toggle" type="button" aria-pressed="false" aria-label="Light theme" title="Light theme">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 3.75a8.25 8.25 0 0 1 0 16.5z" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap hero-copy">
+      <h1 id="headline">Native ports and Blender importers for games you own</h1>
+      <p class="lede">Static recompilations of old console games, importers for their file formats, Unreal Engine plugins and modding tools. <span id="hero-counts"></span></p>
+      <p class="hero-actions">
+        <a class="btn btn-main" href="#projects">Browse projects</a>
+        <a class="btn" href="https://github.com/Tzeentchnet" rel="noopener">GitHub profile</a>
+      </p>
+    </div>
+
+    <div class="strip needs-js" id="strip">
+      <canvas id="stage" tabindex="0" role="img" aria-label="Rows of hex bytes turning into a rotating low-poly 3D model. Drag, or use the left and right arrow keys, to rotate it."></canvas>
+      <div class="strip-tools">
+        <div class="wrap strip-tools-in">
+          <div class="seg" role="group" aria-label="Model">
+            <button type="button" data-model="fighter" aria-pressed="true">Fighter</button>
+            <button type="button" data-model="walker" aria-pressed="false">Walker</button>
+            <button type="button" data-model="tank" aria-pressed="false">Tank</button>
+          </div>
+          <div class="seg" role="group" aria-label="Display">
+            <button type="button" data-display="points" aria-pressed="false">Points</button>
+            <button type="button" data-display="wire" aria-pressed="true">Wire</button>
+            <button type="button" data-display="solid" aria-pressed="false">Solid</button>
+          </div>
+          <div class="seg" role="group" aria-label="Animation">
+            <button type="button" data-jitter aria-pressed="false">PS1 jitter</button>
+            <button type="button" data-pause aria-pressed="false">Pause</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section needs-data" id="work" aria-labelledby="work-title">
+    <h2 id="work-title">Selected work</h2>
+    <div class="work" id="work-list"></div>
+  </section>
+
+  <section class="wrap section" id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">All projects</h2>
+
+    <div class="fallback" role="alert">
+      <p>The project list could not be shown. It needs JavaScript and a small data file from this site.</p>
+      <p><a href="https://github.com/Tzeentchnet?tab=repositories" rel="noopener">See every repository on GitHub</a></p>
+    </div>
+    <p class="loading">Loading the project list.</p>
+
+    <div class="needs-data">
+      <form class="controls" id="controls" role="search" aria-label="Projects">
+        <div class="field field-search">
+          <label for="q">Search by game, format or platform</label>
+          <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        </div>
+        <div class="field field-sort">
+          <label for="sort">Sort by</label>
+          <select id="sort" name="sort">
+            <option value="updated">Recently updated</option>
+            <option value="stars">Most stars</option>
+            <option value="name">Name</option>
+          </select>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
+      </form>
+
+      <div class="result-line">
+        <p id="result-status" role="status" aria-live="polite"></p>
+        <button class="text-btn" id="reset" type="button" hidden>Reset</button>
+      </div>
+
+      <div id="groups"></div>
+
+      <div class="empty" id="empty" hidden>
+        <p class="empty-title">No projects match.</p>
+        <p>Try a shorter name, a platform such as PSP or Xbox, or an engine name.</p>
+        <button class="btn" id="empty-reset" type="button">Reset search and filters</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section about" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <div class="about-copy">
+      <p class="bio">Creator, developer, tools programmer.</p>
+      <p>I write static recompilations of old console games, Blender importers for game formats, Unreal Engine plugins and modding tools. The code is public, so you can read it, build it or report a problem in each repository.</p>
+      <p>The recompilations and importers contain no game files, and you need your own copy of the game to use them. Game names belong to their owners.</p>
+      <p><a class="plain-link" href="https://github.com/Tzeentchnet" rel="noopener">Tzeentchnet on GitHub</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <p>Tzeentchnet</p>
+    <p>Design inspired by <a class="plain-link" href="https://zicore.dev/" rel="noopener">zicore.dev</a></p>
+  </div>
+</footer>
+</body>
+</html>
