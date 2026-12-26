@@ -1,9 +1,9 @@
 {
  "owner": "Tzeentchnet",
  "types": [
-  {"id":"recomp","label":"Recomps & native ports","unit":"Recomp"},
-  {"id":"blender","label":"Blender add-ons","unit":"Blender add-on"},
   {"id":"unreal","label":"Unreal Engine","unit":"Unreal plugin"},
+  {"id":"blender","label":"Blender add-ons","unit":"Blender add-on"},
+  {"id":"recomp","label":"Recomps","unit":"Recomp"},
   {"id":"tool","label":"Modding & tools","unit":"Tool"}
  ],
  "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","KillzoneLiberation-Recomp","CrimsonSkies-Blender","BruteForce","UnrealTail"],

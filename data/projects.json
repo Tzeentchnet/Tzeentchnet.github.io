@@ -2,9 +2,9 @@
  "owner": "Tzeentchnet",
  "types": [
   {
-   "id": "recomp",
-   "label": "Recomps & native ports",
-   "unit": "Recomp"
+   "id": "unreal",
+   "label": "Unreal Engine",
+   "unit": "Unreal plugin"
   },
   {
    "id": "blender",
@@ -12,9 +12,9 @@
    "unit": "Blender add-on"
   },
   {
-   "id": "unreal",
-   "label": "Unreal Engine",
-   "unit": "Unreal plugin"
+   "id": "recomp",
+   "label": "Recomps",
+   "unit": "Recomp"
   },
   {
    "id": "tool",
