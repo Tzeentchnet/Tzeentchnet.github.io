@@ -7,16 +7,17 @@
   {"id":"tool","label":"Modding & tools","unit":"Tool"}
  ],
  "forkOf": {"N3-Ninety-Nine-Nights-Recomp":"WK2D/N3-Ninety-Nine-Nights-Recomp","DisneyPrincess-PS2Recomp":"ran-j/PS2Recomp"},
+ "allReleases": ["BlenderTools-Revamped"],
  "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","KillzoneLiberation-Recomp","CrimsonSkies-Blender","BruteForce","UnrealTail"],
  "projects": {
   "recomp": ["KillzoneRecomp-Extended","KillzoneLiberation-Recomp","KillzoneMercenary-Recomp","BruteForce","g-police-recomp","MetalGearAcid-Recomp","MetalGearAcid2-Recomp","MGSPortableOps","BFBC2-Recomp","N3-Ninety-Nine-Nights-Recomp","Macross-VFX2-Recomp","SDF_Macross","DisneyPrincess-Recomp","DisneyPrincess-PS2Recomp","StrawberryRE","Starflight","metal-slug-apple-silicon","metal-slug-x-apple-silicon","FastDOOM-IRIX","AC-Xi-Windows-Native-Recompilation","BloodWake-AppleSilicon","MechAssault2-AppleSilicon","GRFS-AppleSilicon","psp-recomp","vitarecomp"],
-  "blender": ["BC2_Blender","Battlefield-Refractor-Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","DXHR-Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","SourceIO-Forge","STO_Blender","WowExport-Blender"],
+  "blender": ["BC2_Blender","Battlefield-Refractor-Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools-Revamped","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","DXHR-Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","N3_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","SourceIO-Forge","STO_Blender","WowExport-Blender"],
   "unreal": ["Swash-UnrealEngine","UnrealTail","SSFog","UnrealBanana","HL2Unreal"],
   "tool": ["guerrilla_py","Haloscripts","pimp-my-gun-web"]
  },
  "images": {
   "Battlefield-Refractor-Blender":["vehicle-jeep-faav.png","weapon-bf2142-pac-assault-rifle.png","character-us-light-soldier.png"],
-  "Blender_XSI":["legacy-dog-posed.png"],"BlenderTools":["ue2rigify_2.png"],"BruteForce-Blender":["prop.png"],
+  "Blender_XSI":["legacy-dog-posed.png"],"BlenderTools-Revamped":["control-rig.jpg","blender-props.jpg","unreal-props.jpg"],"N3_Blender":["n3-character-import.png","n3-level-import.png","n3-character-rig.png","n3-prop-import.png"],"BruteForce-Blender":["prop.png"],
   "Chromehounds-Blender":["animated-character.png","socket-assembly.png"],
   "CrimsonSkies-Blender":["pc_import.png","xbox_levelimport.png","xbox_import.png","pc_levelimport.png"],
   "DBZBR-Blender":["map_10_overview.png","00_goku0_costume1_anim.png"],
@@ -37,7 +38,7 @@
   "PortableOps-Blender":["portable_ops_vehicle_zil131.png"],"QuakeBlend":["q3-bsp-import.png"],
   "SSFog":["03_fog_plus_ssms.png","04_height_fog_plus_ssms.png"],
   "STO_Blender":["sfa_LAYERED_overview.png","sov_graph_0.png"],
-  "Swash-UnrealEngine":["02_breaking_wave_swash.png","01_shoreline_overview.png","04_interactive_sand_channel.png","05_offshore_fft_horizon.png"],
+  "Swash-UnrealEngine":["02_breaking_wave_swash.png","01_shoreline_overview.png","04_interactive_sand_channel.png","spray_01_reef_a.png"],
   "UnrealTail":["13_clouds_above_deck.png","02_weather_golden_cumulus.png","01_weather_sky_clear.png","05_weather_thunderstorm.png"],
   "pimp-my-gun-web":["screenshot.png"]
  }

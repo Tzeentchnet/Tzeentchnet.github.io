@@ -10,7 +10,7 @@ OWNER, STATE = CAT["owner"], ROOT / "tools/.state"
 COPY, OUT = ROOT / "tools/copy.json", ROOT / "data/projects.json"
 QUERY = """query($c:String){user(login:"%s"){repositories(first:50,after:$c,privacy:PUBLIC,ownerAffiliations:OWNER){
 pageInfo{hasNextPage endCursor} nodes{name description url isFork createdAt pushedAt stargazerCount primaryLanguage{name}
-licenseInfo{spdxId} latestRelease{tagName url} parent{nameWithOwner url} defaultBranchRef{name}
+licenseInfo{spdxId} latestRelease{tagName} releases(first:10,orderBy:{field:CREATED_AT,direction:DESC}){nodes{isDraft}} parent{nameWithOwner url} defaultBranchRef{name}
 readme:object(expression:"HEAD:README.md"){... on Blob{text}}}}}}""" % OWNER
 
 
@@ -29,6 +29,15 @@ def readme_images(repo):
     text = (repo["readme"] or {}).get("text") or ""
     found = re.findall(r"!\[[^\]]*\]\(([^)\s]+)", text) + re.findall(r'<img[^>]+src="([^"]+)"', text)
     return [f.removeprefix("./") for f in found if not f.startswith("http")]
+
+
+def release_link(repo):
+    """GitHub's own "latest" address, so it never goes stale. It skips pre-releases and shows a single release,
+    so projects with only pre-releases, or several add-ons (allReleases in catalog.json), get the full list."""
+    if not any(not n["isDraft"] for n in repo["releases"]["nodes"]):
+        return None
+    single = repo["latestRelease"] and repo["name"] not in CAT.get("allReleases", [])
+    return {"url": repo["url"] + ("/releases/latest" if single else "/releases")}
 
 
 def make_image(job):
@@ -74,7 +83,7 @@ def main():
             "blurb": c.get("blurb", r["description"] or ""), "tags": c.get("tags", []), "url": r["url"],
             "language": (r["primaryLanguage"] or {}).get("name"), "stars": r["stargazerCount"],
             "created": r["createdAt"][:10], "updated": r["pushedAt"][:10],
-            "release": {"tag": r["latestRelease"]["tagName"], "url": r["latestRelease"]["url"]} if r["latestRelease"] else None,
+            "release": release_link(r),
             "forkOf": {"name": r["parent"]["nameWithOwner"], "url": r["parent"]["url"]} if r["parent"] else None,
             "featured": CAT["featured"].index(name) + 1 if name in CAT["featured"] else None, "images": images})
         text = re.sub(r"<[^>]+>|\[?!\[[^\]]*\]\([^)]*\)(\]\([^)]*\))?", "", (r["readme"] or {}).get("text") or "")

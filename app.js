@@ -1631,7 +1631,7 @@ function actions(project, unitName, button) {
   return el('div', { class: 'actions' },
     el('a', { class: `${cls}view`, href: safeUrl(project.url), rel: 'noopener' }, el('span', {}, 'View on GitHub', about())),
     project.release && el('a', { class: `${cls}download`, href: safeUrl(project.release.url), rel: 'noopener' },
-      'Download', el('span', { class: 'tag-value' }, project.release.tag), about()));
+      'Download', about()));
 }
 
 /* Fill the frame only when that crops little. Otherwise show the whole image. */

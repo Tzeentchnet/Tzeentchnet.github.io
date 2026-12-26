@@ -371,19 +371,6 @@
   ],
   "alts": []
  },
- "BlenderTools": {
-  "title": "Blender Tools",
-  "subtitle": "Blender to Unreal Engine add-ons",
-  "blurb": "Use Send to Unreal and UE to Rigify in game workflows between Blender and Unreal. The upgrade to Blender 5.x and Unreal Engine 5.7 is a work in progress.",
-  "tags": [
-   "Blender 5",
-   "Unreal Engine 5.7",
-   "Rigify"
-  ],
-  "alts": [
-   "UE to Rigify screenshot"
-  ]
- },
  "TexTools-Blender": {
   "title": "TexTools",
   "subtitle": "UV and texture tools for Blender",
@@ -764,7 +751,7 @@
  "Swash-UnrealEngine": {
   "title": "UnrealShore",
   "subtitle": "Ocean and shore simulation for Unreal",
-  "blurb": "Simulate ocean waves, breaking surf, swash and wet, deformable sand on the GPU in real time, working with Unreal's Water and Landscape systems.",
+  "blurb": "Simulate ocean waves, breaking surf, spray and wet, deformable sand on the GPU in real time, working with Unreal's Water and Landscape systems. Includes beach and reef demos.",
   "tags": [
    "Unreal Engine 5.8",
    "GPU simulation",
@@ -774,7 +761,7 @@
    "Breaking wave and swash",
    "Shoreline overview",
    "Interactive sand channel",
-   "Offshore FFT waves to the horizon"
+   "Whitewater surging between reef rocks"
   ]
  },
  "UnrealTail": {
@@ -892,5 +879,35 @@
    "C++"
   ],
   "alts": []
+ },
+ "BlenderTools-Revamped": {
+  "title": "Blender Tools Revamped",
+  "subtitle": "Blender to Unreal Engine add-ons",
+  "blurb": "Send meshes, animations and hair to an open Unreal Editor with one click, and animate Unreal characters with Rigify controls. For Blender 5 and Unreal Engine 5.7 or newer.",
+  "tags": [
+   "Blender 5",
+   "Unreal Engine 5.7",
+   "Rigify"
+  ],
+  "alts": [
+   "Unreal mannequin with a Rigify control rig in Blender",
+   "Crates and barrels in Blender",
+   "The same crates and barrels in an Unreal level"
+  ]
+ },
+ "N3_Blender": {
+  "title": "N3: Ninety-Nine Nights",
+  "subtitle": "Xbox 360 asset importer for Blender",
+  "blurb": "Import rigged characters, animations, levels and props from your own copy of N3: Ninety-Nine Nights. This is a research preview, so accuracy against the game is still being checked.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox 360"
+  ],
+  "alts": [
+   "Three imported characters",
+   "Imported castle level",
+   "Imported knight beside its armature",
+   "Imported windmill, houses, tent and trees"
+  ]
  }
 }

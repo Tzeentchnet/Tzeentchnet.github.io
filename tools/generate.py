@@ -6,7 +6,7 @@
 
 Credentials come from the environment or an `ant auth login` profile. Never put a key in this folder.
 """
-import base64, json, re, sys, time
+import base64, difflib, json, re, sys, time
 from pathlib import Path
 
 import anthropic
@@ -90,6 +90,15 @@ def write_copy():
     (TOOLS / "copy.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
 
 
+def hand_edits():
+    """Changes made since the API last wrote each file, so a revision keeps them."""
+    out = ""
+    for old in sorted((STATE / "last").glob("*")):
+        a, b = (p.read_text("utf-8").splitlines(True) for p in (old, ROOT / old.name))
+        out += "".join(difflib.unified_diff(a, b, "your last version of " + old.name, "current " + old.name))
+    return "\n\nThese edits were made to your files since your last reply. Keep them:\n" + out if out else ""
+
+
 def converse(label, content, history):
     history.append({"role": "user", "content": content})
     msg = call(label, system=SYSTEM, output_config={"effort": "high"}, messages=history)
@@ -99,6 +108,8 @@ def converse(label, content, history):
     (STATE / "history.json").write_text(json.dumps(history), "utf-8")
     for name, body in files.items():
         (ROOT / name).write_text(body, "utf-8", newline="\n")
+        (STATE / "last").mkdir(exist_ok=True)
+        (STATE / "last" / name).write_text(body, "utf-8", newline="\n")
         print("wrote", name, f"{len(body):,} characters")
     print(re.sub(r"^=== FILE: .*?^=== END FILE ===", "", text_of(msg), flags=re.S | re.M).strip())
 
@@ -113,7 +124,7 @@ def main():
                                   + (ROOT / "data/projects.json").read_text("utf-8") + "\n</projects_json>"}], [])
     elif cmd == "revise" and args:
         converse("revise", [image(p) for p in args[1:]] + [{"type": "text", "text": Path(args[0]).read_text("utf-8")
-                 + "\n\nReturn only the files that change, each complete."}], json.loads((STATE / "history.json").read_text("utf-8")))
+                 + hand_edits() + "\n\nReturn only the files that change, each complete."}], json.loads((STATE / "history.json").read_text("utf-8")))
     else:
         sys.exit(__doc__)
 

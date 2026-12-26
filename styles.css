@@ -363,7 +363,6 @@ h2 {
 .tags { display: flex; flex-wrap: wrap; column-gap: .4em; color: var(--muted); font-size: .9375rem; }
 .tags li:not(:last-child)::after { content: ","; }
 
-.tag-value { font-family: var(--mono); font-size: .875em; font-weight: 500; overflow-wrap: anywhere; }
 
 .fork { color: var(--muted); font-size: .9375rem; }
 .fork a {
