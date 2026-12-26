@@ -347,7 +347,9 @@
    "3ds Max",
    "NumPy"
   ],
-  "alts": []
+  "alts": [
+   "Textured rocket launcher model in Blender"
+  ]
  },
  "Blender-v5-DAE-Importer-Add-on": {
   "title": "Simple COLLADA",
@@ -487,7 +489,9 @@
    "Blender 5.2",
    "Xbox 360"
   ],
-  "alts": []
+  "alts": [
+   "Imported Ghost soldier in camouflage gear"
+  ]
  },
  "GundamBreaker-Blender": {
   "title": "Gundam Breaker",
@@ -746,7 +750,10 @@
    "Blender 5",
    "World of Warcraft"
   ],
-  "alts": []
+  "alts": [
+   "World of Warcraft building beside its collision mesh",
+   "Character model shown twice, with different attachment positions"
+  ]
  },
  "Swash-UnrealEngine": {
   "title": "UnrealShore",

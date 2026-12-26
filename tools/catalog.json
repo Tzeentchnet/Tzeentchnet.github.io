@@ -17,7 +17,7 @@
  },
  "images": {
   "Battlefield-Refractor-Blender":["vehicle-jeep-faav.png","weapon-bf2142-pac-assault-rifle.png","character-us-light-soldier.png"],
-  "Blender_XSI":["legacy-dog-posed.png"],"BlenderTools-Revamped":["control-rig.jpg","blender-props.jpg","unreal-props.jpg"],"N3_Blender":["n3-character-import.png","n3-level-import.png","n3-character-rig.png","n3-prop-import.png"],"BruteForce-Blender":["prop.png"],
+  "Blender_XSI":["legacy-dog-posed.png"],"BlenderMax":["docs/images/rl.png"],"GRFS-Blender":["docs/images/ghost_front_f1.png"],"WowExport-Blender":["docs/collision.png","docs/attachments.png"],"BlenderTools-Revamped":["control-rig.jpg","blender-props.jpg","unreal-props.jpg"],"N3_Blender":["n3-character-import.png","n3-level-import.png","n3-character-rig.png","n3-prop-import.png"],"BruteForce-Blender":["prop.png"],
   "Chromehounds-Blender":["animated-character.png","socket-assembly.png"],
   "CrimsonSkies-Blender":["pc_import.png","xbox_levelimport.png","xbox_import.png","pc_levelimport.png"],
   "DBZBR-Blender":["map_10_overview.png","00_goku0_costume1_anim.png"],

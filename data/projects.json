@@ -800,7 +800,14 @@
     "url": "https://github.com/nrgsille76/io_scene_max"
    },
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/blendermax-1.webp",
+     "w": 1000,
+     "h": 500,
+     "alt": "Textured rocket launcher model in Blender"
+    }
+   ]
   },
   {
    "id": "Blender-v5-DAE-Importer-Add-on",
@@ -1198,7 +1205,14 @@
    },
    "forkOf": null,
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/grfs-blender-1.webp",
+     "w": 500,
+     "h": 600,
+     "alt": "Imported Ghost soldier in camouflage gear"
+    }
+   ]
   },
   {
    "id": "GundamBreaker-Blender",
@@ -1885,7 +1899,20 @@
     "url": "https://github.com/Kruithne/wow.export"
    },
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/wowexport-blender-1.webp",
+     "w": 1280,
+     "h": 640,
+     "alt": "World of Warcraft building beside its collision mesh"
+    },
+    {
+     "src": "assets/img/wowexport-blender-2.webp",
+     "w": 1280,
+     "h": 640,
+     "alt": "Character model shown twice, with different attachment positions"
+    }
+   ]
   },
   {
    "id": "Swash-UnrealEngine",

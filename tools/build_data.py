@@ -69,7 +69,8 @@ def main():
         images = []
         paths = readme_images(r)
         for i, tail in enumerate(CAT["images"].get(name, [])):
-            path = next((p for p in paths if p.replace("/", "_").endswith(tail)), None)
+            # A full path names a file in the repo; a bare name is looked up in the README.
+            path = tail if "/" in tail else next((p for p in paths if p.replace("/", "_").endswith(tail)), None)
             dest = img_dir / f"{name.lower()}-{i + 1}.webp"
             if path and "--images" in sys.argv:
                 jobs.append((name, r["defaultBranchRef"]["name"], path, dest))
