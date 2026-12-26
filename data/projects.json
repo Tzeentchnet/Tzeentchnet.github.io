@@ -2028,7 +2028,9 @@
    "stars": 0,
    "created": "2026-12-18",
    "updated": "2026-12-25",
-   "release": null,
+   "release": {
+    "url": "https://github.com/Tzeentchnet/SSFog/releases/latest"
+   },
    "forkOf": null,
    "featured": null,
    "images": [
