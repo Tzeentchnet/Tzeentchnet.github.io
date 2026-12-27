@@ -66,7 +66,7 @@
    "updated": "2026-11-23",
    "release": null,
    "forkOf": null,
-   "featured": 5,
+   "featured": null,
    "images": []
   },
   {
@@ -1853,7 +1853,7 @@
     "name": "REDxEYE/SourceIO",
     "url": "https://github.com/REDxEYE/SourceIO"
    },
-   "featured": null,
+   "featured": 5,
    "images": [
     {
      "src": "assets/img/sourceio-forge-1.webp",
@@ -1866,6 +1866,18 @@
      "w": 1280,
      "h": 720,
      "alt": "Counter-Strike 2 map de_dust2 seen from above"
+    },
+    {
+     "src": "assets/img/sourceio-forge-3.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Dota 2 hero Juggernaut with his glowing sword"
+    },
+    {
+     "src": "assets/img/sourceio-forge-4.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Alyx standing next to the robot Dog from Half-Life 2"
     }
    ]
   },

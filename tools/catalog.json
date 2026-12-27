@@ -8,7 +8,7 @@
  ],
  "forkOf": {"N3-Ninety-Nine-Nights-Recomp":"WK2D/N3-Ninety-Nine-Nights-Recomp","DisneyPrincess-PS2Recomp":"ran-j/PS2Recomp"},
  "allReleases": ["BlenderTools-Revamped"],
- "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","KillzoneLiberation-Recomp","CrimsonSkies-Blender","BruteForce","UnrealTail"],
+ "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","SourceIO-Forge","CrimsonSkies-Blender","BruteForce","UnrealTail"],
  "projects": {
   "recomp": ["KillzoneRecomp-Extended","KillzoneLiberation-Recomp","KillzoneMercenary-Recomp","BruteForce","g-police-recomp","MetalGearAcid-Recomp","MetalGearAcid2-Recomp","MGSPortableOps","BFBC2-Recomp","N3-Ninety-Nine-Nights-Recomp","Macross-VFX2-Recomp","SDF_Macross","DisneyPrincess-Recomp","DisneyPrincess-PS2Recomp","StrawberryRE","Starflight","metal-slug-apple-silicon","metal-slug-x-apple-silicon","FastDOOM-IRIX","AC-Xi-Windows-Native-Recompilation","BloodWake-AppleSilicon","MechAssault2-AppleSilicon","GRFS-AppleSilicon","psp-recomp","vitarecomp"],
   "blender": ["BC2_Blender","Battlefield-Refractor-Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools-Revamped","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","DXHR-Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","N3_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","SourceIO-Forge","STO_Blender","WowExport-Blender"],
@@ -25,7 +25,7 @@
   "FastDOOM-IRIX":["fastdoom.png"],"G-Police-Blender":["gpolice_texture_materials_preview.png","gpolice_representative_assets_preview.png"],
   "g-police-recomp":["banner_gpolicerecomp.webp"],"GRFS-AppleSilicon":["campaign.jpg","guerrilla.jpg"],
   "GundamBreaker-Blender":["chr4175-animation-material-preview.png"],"JStars-Blender":["levelimport_soulsociety.png"],
-  "SourceIO-Forge":["tf2-heavy-sentry.jpg","cs2-de-dust2.jpg"],"ME3_Blender":["hero.jpg","me2-illium.jpg"],"Killzone-Blender-Importer":["MountainPass_PlayerView.jpg","HelghastAssaultHQ_ImportedMap.png"],
+  "SourceIO-Forge":["tf2-heavy-sentry.jpg","cs2-de-dust2.jpg","dota2-juggernaut.jpg","hl2-alyx-dog.jpg"],"ME3_Blender":["hero.jpg","me2-illium.jpg"],"Killzone-Blender-Importer":["MountainPass_PlayerView.jpg","HelghastAssaultHQ_ImportedMap.png"],
   "Killzone2_Blender":["Blender_KZ2_MapImport.png","Blender_KZ2_RiggedModels.png"],
   "KillzoneLiberation-Blender":["out_c1m1_close.png","out_docks.png"],
   "MAG-Blender":["map_kennicott.png","vehicle_cougar.png"],
