@@ -107,7 +107,7 @@
    "language": "C",
    "stars": 27,
    "created": "2026-10-31",
-   "updated": "2026-12-23",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/BruteForce/releases/latest"
    },
@@ -231,9 +231,9 @@
    ],
    "url": "https://github.com/Tzeentchnet/BFBC2-Recomp",
    "language": "C++",
-   "stars": 5,
+   "stars": 7,
    "created": "2026-12-01",
-   "updated": "2026-12-01",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/BFBC2-Recomp/releases/latest"
    },
@@ -306,7 +306,7 @@
    "language": "Odin",
    "stars": 7,
    "created": "2026-11-16",
-   "updated": "2026-12-05",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/SDF_Macross/releases/latest"
    },
@@ -397,7 +397,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/Starflight",
    "language": "CMake",
-   "stars": 0,
+   "stars": 1,
    "created": "2026-10-15",
    "updated": "2026-11-21",
    "release": null,
@@ -524,8 +524,10 @@
    "language": "C",
    "stars": 1,
    "created": "2026-10-29",
-   "updated": "2026-12-25",
-   "release": null,
+   "updated": "2026-12-27",
+   "release": {
+    "url": "https://github.com/Tzeentchnet/BloodWake-AppleSilicon/releases"
+   },
    "forkOf": {
     "name": "minimalice92/bloodwake-recomp",
     "url": "https://github.com/minimalice92/bloodwake-recomp"
@@ -1007,7 +1009,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/CrimsonSkies-Blender",
    "language": "Python",
-   "stars": 3,
+   "stars": 4,
    "created": "2026-11-23",
    "updated": "2026-12-22",
    "release": {
@@ -1302,7 +1304,7 @@
    "type": "blender",
    "title": "Killzone Asset Tools",
    "subtitle": "Killzone importer for Blender",
-   "blurb": "Browse, inspect and import Killzone maps, models, weapons and textures. Native game formats are read-only, so edits cannot be written back.",
+   "blurb": "Import Killzone levels with their baked light, fog and sky, plus characters, weapons, animations and textures. Native game formats are read-only, so edits cannot be written back.",
    "tags": [
     "Blender 5.2",
     "Killzone"
@@ -1311,7 +1313,7 @@
    "language": "Python",
    "stars": 1,
    "created": "2026-10-22",
-   "updated": "2026-12-23",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/Killzone-Blender-Importer/releases/latest"
    },
@@ -1321,14 +1323,14 @@
     {
      "src": "assets/img/killzone-blender-importer-1.webp",
      "w": 1280,
-     "h": 683,
-     "alt": "Imported Helghast Assault HQ map"
+     "h": 720,
+     "alt": "Snowy Mountain Pass level with a landing pad and gun emplacement"
     },
     {
      "src": "assets/img/killzone-blender-importer-2.webp",
      "w": 1280,
-     "h": 819,
-     "alt": "Imported hovertank model"
+     "h": 683,
+     "alt": "Imported Helghast Assault HQ map"
     }
    ]
   },
@@ -1517,7 +1519,7 @@
    "type": "blender",
    "title": "Mass Explorer",
    "subtitle": "Mass Effect importer for Blender",
-   "blurb": "Import levels, characters, animations, cutscenes and conversations from Mass Effect Legendary Edition and the 2012 Mass Effect 3, without external tools.",
+   "blurb": "Import whole levels, complete characters, animations, cutscenes and conversations from Mass Effect Legendary Edition and the 2012 Mass Effect 3, without external tools.",
    "tags": [
     "Blender 5.2",
     "Mass Effect",
@@ -1527,13 +1529,26 @@
    "language": "Python",
    "stars": 0,
    "created": "2026-12-09",
-   "updated": "2026-12-13",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/ME3_Blender/releases/latest"
    },
    "forkOf": null,
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/me3_blender-1.webp",
+     "w": 1280,
+     "h": 620,
+     "alt": "Cerberus Atlas mech and its pilot on a landing pad above snowy mountains"
+    },
+    {
+     "src": "assets/img/me3_blender-2.webp",
+     "w": 1280,
+     "h": 640,
+     "alt": "Nos Astra on Illium at dusk"
+    }
+   ]
   },
   {
    "id": "MechAssault2-Blender",
@@ -1819,7 +1834,7 @@
    "type": "blender",
    "title": "SourceIO Forge",
    "subtitle": "Source engine asset importer for Blender",
-   "blurb": "Import models, maps, materials, textures and animations from GoldSrc, Source and Source 2 games, and author static assets for CS2 and Source 1.",
+   "blurb": "Import models, maps, materials, animations and sounds from GoldSrc, Source and Source 2 games such as Half-Life 2, Team Fortress 2, Counter-Strike 2 and Dota 2, and author static assets for CS2 and Source 1.",
    "tags": [
     "Blender 5.2",
     "GoldSrc",
@@ -1830,7 +1845,7 @@
    "language": "Python",
    "stars": 1,
    "created": "2026-10-08",
-   "updated": "2026-11-16",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/SourceIO-Forge/releases/latest"
    },
@@ -1839,7 +1854,20 @@
     "url": "https://github.com/REDxEYE/SourceIO"
    },
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/sourceio-forge-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Team Fortress 2 Heavy beside a level 3 sentry gun"
+    },
+    {
+     "src": "assets/img/sourceio-forge-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Counter-Strike 2 map de_dust2 seen from above"
+    }
+   ]
   },
   {
    "id": "STO_Blender",
@@ -1890,7 +1918,7 @@
    "language": "JavaScript",
    "stars": 0,
    "created": "2026-12-22",
-   "updated": "2026-12-25",
+   "updated": "2026-12-27",
    "release": {
     "url": "https://github.com/Tzeentchnet/WowExport-Blender/releases/latest"
    },
@@ -1981,8 +2009,10 @@
    "language": "C++",
    "stars": 0,
    "created": "2026-12-18",
-   "updated": "2026-12-18",
-   "release": null,
+   "updated": "2026-12-26",
+   "release": {
+    "url": "https://github.com/Tzeentchnet/UnrealTail/releases/latest"
+   },
    "forkOf": null,
    "featured": 8,
    "images": [

@@ -533,14 +533,14 @@
  "Killzone-Blender-Importer": {
   "title": "Killzone Asset Tools",
   "subtitle": "Killzone importer for Blender",
-  "blurb": "Browse, inspect and import Killzone maps, models, weapons and textures. Native game formats are read-only, so edits cannot be written back.",
+  "blurb": "Import Killzone levels with their baked light, fog and sky, plus characters, weapons, animations and textures. Native game formats are read-only, so edits cannot be written back.",
   "tags": [
    "Blender 5.2",
    "Killzone"
   ],
   "alts": [
-   "Imported Helghast Assault HQ map",
-   "Imported hovertank model"
+   "Snowy Mountain Pass level with a landing pad and gun emplacement",
+   "Imported Helghast Assault HQ map"
   ]
  },
  "Killzone2_Blender": {
@@ -616,13 +616,16 @@
  "ME3_Blender": {
   "title": "Mass Explorer",
   "subtitle": "Mass Effect importer for Blender",
-  "blurb": "Import levels, characters, animations, cutscenes and conversations from Mass Effect Legendary Edition and the 2012 Mass Effect 3, without external tools.",
+  "blurb": "Import whole levels, complete characters, animations, cutscenes and conversations from Mass Effect Legendary Edition and the 2012 Mass Effect 3, without external tools.",
   "tags": [
    "Blender 5.2",
    "Mass Effect",
    "NumPy"
   ],
-  "alts": []
+  "alts": [
+   "Cerberus Atlas mech and its pilot on a landing pad above snowy mountains",
+   "Nos Astra on Illium at dusk"
+  ]
  },
  "MechAssault2-Blender": {
   "title": "MechAssault 2: Lone Wolf",
@@ -720,14 +723,17 @@
  "SourceIO-Forge": {
   "title": "SourceIO Forge",
   "subtitle": "Source engine asset importer for Blender",
-  "blurb": "Import models, maps, materials, textures and animations from GoldSrc, Source and Source 2 games, and author static assets for CS2 and Source 1.",
+  "blurb": "Import models, maps, materials, animations and sounds from GoldSrc, Source and Source 2 games such as Half-Life 2, Team Fortress 2, Counter-Strike 2 and Dota 2, and author static assets for CS2 and Source 1.",
   "tags": [
    "Blender 5.2",
    "GoldSrc",
    "Source",
    "Source 2"
   ],
-  "alts": []
+  "alts": [
+   "Team Fortress 2 Heavy beside a level 3 sentry gun",
+   "Counter-Strike 2 map de_dust2 seen from above"
+  ]
  },
  "STO_Blender": {
   "title": "Star Trek Online",
