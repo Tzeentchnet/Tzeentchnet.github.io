@@ -1152,6 +1152,42 @@
    ]
   },
   {
+   "id": "FirstAssault_Blender",
+   "type": "blender",
+   "title": "Ghost in the Shell: First Assault",
+   "subtitle": "PC asset importer for Blender",
+   "blurb": "Import characters, weapons, Tachikomas, props, animations and complete maps from Stand Alone Complex: First Assault Online, straight from your installed copy of the game.",
+   "tags": [
+    "Blender 5.2",
+    "Windows",
+    "Ghost in the Shell"
+   ],
+   "url": "https://github.com/Tzeentchnet/FirstAssault_Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2026-12-27",
+   "updated": "2026-12-27",
+   "release": {
+    "url": "https://github.com/Tzeentchnet/FirstAssault_Blender/releases/latest"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/firstassault_blender-1.webp",
+     "w": 1280,
+     "h": 640,
+     "alt": "Motoko firing beside a Tachikoma on a neon-lit street"
+    },
+    {
+     "src": "assets/img/firstassault_blender-2.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Imported First Assault map in Blender"
+    }
+   ]
+  },
+  {
    "id": "G-Police-Blender",
    "type": "blender",
    "title": "G-Police",

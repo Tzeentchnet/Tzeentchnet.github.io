@@ -924,5 +924,19 @@
    "Imported knight beside its armature",
    "Imported windmill, houses, tent and trees"
   ]
+ },
+ "FirstAssault_Blender": {
+  "title": "Ghost in the Shell: First Assault",
+  "subtitle": "PC asset importer for Blender",
+  "blurb": "Import characters, weapons, Tachikomas, props, animations and complete maps from Stand Alone Complex: First Assault Online, straight from your installed copy of the game.",
+  "tags": [
+   "Blender 5.2",
+   "Windows",
+   "Ghost in the Shell"
+  ],
+  "alts": [
+   "Motoko firing beside a Tachikoma on a neon-lit street",
+   "Imported First Assault map in Blender"
+  ]
  }
 }
