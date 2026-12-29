@@ -15,7 +15,7 @@
  "KillzoneLiberation-Recomp": {
   "title": "Killzone: Liberation",
   "subtitle": "PSP recompilation for Windows and macOS",
-  "blurb": "Build a native version of Killzone: Liberation from source and your own USA disc image, with optional twin-stick controls. No ready-made executable is provided.",
+  "blurb": "Build a native version of Killzone: Liberation from source and your own USA disc image, with experimental twin-stick controls. No ready-made executable is provided.",
   "tags": [
    "PSP",
    "Windows",
@@ -40,7 +40,7 @@
  "BruteForce": {
   "title": "Brute Force",
   "subtitle": "Xbox recompilation for Windows",
-  "blurb": "Build an early native Windows port of Brute Force from your own North American disc image. It renders through Direct3D 11, with experimental Vulkan support.",
+  "blurb": "Build an early native Windows port of Brute Force from your own North American or European disc image. It renders through Direct3D 11, with experimental Vulkan support.",
   "tags": [
    "Xbox",
    "Windows",
@@ -124,7 +124,7 @@
  "SDF_Macross": {
   "title": "Chou Jikuu Yousai Macross",
   "subtitle": "PS2 recompilation for Windows",
-  "blurb": "Drop your own Japanese disc image on the program to build and start the game natively with a Vulkan renderer. This is a research-stage project with known compatibility limits.",
+  "blurb": "Build and play the Japanese PS2 game as a native Windows program from your own disc image, with a Vulkan renderer and optional draft English text. This is a research-stage project, and the whole game has not been confirmed to work.",
   "tags": [
    "PS2",
    "Windows",
@@ -289,14 +289,17 @@
  "BC2_Blender": {
   "title": "Battlefield: Bad Company 2",
   "subtitle": "Frostbite 1 importer for Blender",
-  "blurb": "Browse game archives and import meshes, textures, characters, vehicles and maps from Bad Company 2 and Battlefield 1943. Support varies by asset and platform.",
+  "blurb": "Browse game archives and import characters, complete vehicles, weapons, textures and maps from Bad Company 2, its Vietnam expansion and Battlefield 1943. Support varies by asset and platform.",
   "tags": [
    "Blender 5.2",
    "Frostbite",
    "Xbox 360",
    "Windows"
   ],
-  "alts": []
+  "alts": [
+   "Soldiers, tanks and aircraft from both games on the Wake Island beach",
+   "Snowy mountain map with a satellite dish"
+  ]
  },
  "Battlefield-Refractor-Blender": {
   "title": "Battlefield Refractor",
@@ -753,7 +756,7 @@
  "WowExport-Blender": {
   "title": "WowExport-Blender",
   "subtitle": "World of Warcraft exporter for Blender",
-  "blurb": "Export World of Warcraft assets directly to .blend, or import models and map tiles with materials, foliage and liquids. An independent fork of wow.export.",
+  "blurb": "Export World of Warcraft assets directly to .blend, or import models, animations and map tiles with materials, foliage and liquids. An independent fork of wow.export.",
   "tags": [
    "Blender 5",
    "World of Warcraft"
@@ -937,6 +940,48 @@
   "alts": [
    "Motoko firing beside a Tachikoma on a neon-lit street",
    "Imported First Assault map in Blender"
+  ]
+ },
+ "Blacklight_Blender": {
+  "title": "Blacklight: Retribution",
+  "subtitle": "PC asset importer for Blender",
+  "blurb": "Import operators with all their gear, heroes, weapons built from swappable parts, hardsuits, animations and all 28 maps, straight from the game's own files.",
+  "tags": [
+   "Blender 5.2",
+   "Windows",
+   "Blacklight"
+  ],
+  "alts": [
+   "Rhino and Gunman hardsuits on either side of an operator",
+   "Imported SeaPort map"
+  ]
+ },
+ "Dirge_Blender": {
+  "title": "Dirge of Cerberus",
+  "subtitle": "PS2 asset importer for Blender",
+  "blurb": "Import models, animations, facial expressions, materials and levels from Dirge of Cerberus: Final Fantasy VII, straight from your own disc image.",
+  "tags": [
+   "Blender 5.2",
+   "PS2",
+   "Final Fantasy VII"
+  ],
+  "alts": [
+   "Vincent standing in the market street of Kalm",
+   "Creatures and a walking machine, with Behemoth in the middle"
+  ]
+ },
+ "Quakewars_Blender": {
+  "title": "Enemy Territory: Quake Wars",
+  "subtitle": "PC asset importer for Blender",
+  "blurb": "Import maps with their terrain and scenery, props, soldiers, vehicles, animations and materials straight from the .pk4 files of an installed game.",
+  "tags": [
+   "Blender 5.2",
+   "Windows",
+   "Quake"
+  ],
+  "alts": [
+   "Imported Valley map with buildings below a rocky hillside",
+   "Imported soldiers and vehicles"
   ]
  }
 }
