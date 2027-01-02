@@ -11,13 +11,19 @@
  "featured": ["KillzoneRecomp-Extended","MGS4_Blender","g-police-recomp","Swash-UnrealEngine","SourceIO-Forge","CrimsonSkies-Blender","BruteForce","UnrealTail"],
  "projects": {
   "recomp": ["KillzoneRecomp-Extended","KillzoneLiberation-Recomp","KillzoneMercenary-Recomp","BruteForce","g-police-recomp","MetalGearAcid-Recomp","MetalGearAcid2-Recomp","MGSPortableOps","BFBC2-Recomp","N3-Ninety-Nine-Nights-Recomp","Macross-VFX2-Recomp","SDF_Macross","DisneyPrincess-Recomp","DisneyPrincess-PS2Recomp","StrawberryRE","Starflight","metal-slug-apple-silicon","metal-slug-x-apple-silicon","FastDOOM-IRIX","AC-Xi-Windows-Native-Recompilation","BloodWake-AppleSilicon","MechAssault2-AppleSilicon","GRFS-AppleSilicon","psp-recomp","vitarecomp"],
-  "blender": ["BC2_Blender","Battlefield-Refractor-Blender","Blacklight_Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools-Revamped","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","Dirge_Blender","DXHR-Blender","FirstAssault_Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","N3_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","Quakewars_Blender","SourceIO-Forge","STO_Blender","WowExport-Blender"],
+  "blender": ["BC2_Blender","bf2mc_Blender","Battlefield-Refractor-Blender","Blacklight_Blender","Blender_XSI","BlenderLight","BlenderMax","Blender-v5-DAE-Importer-Add-on","BlenderGIS_HyperEdition","BlenderTools-Revamped","TexTools-Blender","BruteForce-Blender","Chromehounds-Blender","CrimsonSkies-Blender","CryBlend","DBZBR-Blender","Dirge_Blender","DXHR-Blender","FirstAssault_Blender","G-Police-Blender","GRFS-Blender","GundamBreaker-Blender","Insomniac_Blender","JStars-Blender","Killzone-Blender-Importer","Killzone2_Blender","KillzoneLiberation-Blender","Macross-SDF-Blender","Macross-VFX2-Blender","MAG-Blender","ME3_Blender","MechAssault2-Blender","MGS4_Blender","N3_Blender","NifBlend","OGStarfighter-Blender","OOTR_Blender","PortableOps-Blender","QuakeBlend","Quakewars_Blender","SourceIO-Forge","STO_Blender","WowExport-Blender"],
   "unreal": ["Swash-UnrealEngine","UnrealTail","SSFog","UnrealBanana","HL2Unreal"],
   "tool": ["guerrilla_py","Haloscripts","pimp-my-gun-web"]
  },
  "images": {
+  "bf2mc_Blender":["docs/images/hero.jpg","docs/images/vehicles.jpg","docs/images/level_wake.jpg"],
+  "SDF_Macross":["docs/images/ui/settings-hold-tab.png","docs/images/ui/game-menu.png"],
+  "BruteForce":["docs/images/settings.png"],
+  "BFBC2-Recomp":["docs/ui/escape-menu.png"],
+  "TexTools-Blender":["docs/ui/overview.png"],
+  "BlenderLight":["docs/images/banner.webp"],
   "Battlefield-Refractor-Blender":["vehicle-jeep-faav.png","weapon-bf2142-pac-assault-rifle.png","character-us-light-soldier.png"],
-  "Blender_XSI":["legacy-dog-posed.png"],"BlenderMax":["docs/images/rl.png"],"GRFS-Blender":["docs/images/ghost_front_f1.png"],"WowExport-Blender":["docs/collision.png","docs/attachments.png"],"BlenderTools-Revamped":["control-rig.jpg","blender-props.jpg","unreal-props.jpg"],"N3_Blender":["n3-character-import.png","n3-level-import.png","n3-character-rig.png","n3-prop-import.png"],"BruteForce-Blender":["prop.png"],
+  "Blender_XSI":["docs/images/import-window.png","docs/images/textured-models.png","docs/images/native-scene.png"],"BlenderMax":["docs/images/rl.png"],"GRFS-Blender":["docs/images/ghost_front_f1.png"],"WowExport-Blender":["docs/collision.png","docs/attachments.png"],"BlenderTools-Revamped":["control-rig.jpg","blender-props.jpg","unreal-props.jpg"],"N3_Blender":["n3-character-import.png","n3-level-import.png","n3-character-rig.png","n3-prop-import.png"],"BruteForce-Blender":["prop.png"],
   "Chromehounds-Blender":["animated-character.png","socket-assembly.png"],
   "CrimsonSkies-Blender":["pc_import.png","xbox_levelimport.png","xbox_import.png","pc_levelimport.png"],
   "DBZBR-Blender":["map_10_overview.png","00_goku0_costume1_anim.png"],

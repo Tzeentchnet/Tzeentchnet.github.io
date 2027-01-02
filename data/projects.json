@@ -38,7 +38,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/KillzoneRecomp-Extended",
    "language": "C++",
-   "stars": 33,
+   "stars": 35,
    "created": "2026-10-17",
    "updated": "2026-12-26",
    "release": null,
@@ -61,7 +61,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/KillzoneLiberation-Recomp",
    "language": "Python",
-   "stars": 30,
+   "stars": 31,
    "created": "2026-10-19",
    "updated": "2026-12-28",
    "release": null,
@@ -96,7 +96,7 @@
    "type": "recomp",
    "title": "Brute Force",
    "subtitle": "Xbox recompilation for Windows",
-   "blurb": "Build an early native Windows port of Brute Force from your own North American or European disc image. It renders through Direct3D 11, with experimental Vulkan support.",
+   "blurb": "Build an unfinished native Windows port of Brute Force from your own North American or European disc image. Draws at up to 4K through Direct3D 11 or Vulkan, with an options menu in the game.",
    "tags": [
     "Xbox",
     "Windows",
@@ -105,15 +105,22 @@
    ],
    "url": "https://github.com/Tzeentchnet/BruteForce",
    "language": "C",
-   "stars": 28,
+   "stars": 30,
    "created": "2026-10-31",
-   "updated": "2026-12-28",
+   "updated": "2027-01-01",
    "release": {
     "url": "https://github.com/Tzeentchnet/BruteForce/releases/latest"
    },
    "forkOf": null,
    "featured": 7,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/bruteforce-1.webp",
+     "w": 1280,
+     "h": 800,
+     "alt": "In-game options menu with graphics settings"
+    }
+   ]
   },
   {
    "id": "g-police-recomp",
@@ -156,7 +163,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/MetalGearAcid-Recomp",
    "language": "Python",
-   "stars": 16,
+   "stars": 17,
    "created": "2026-10-21",
    "updated": "2026-12-28",
    "release": {
@@ -203,9 +210,9 @@
    ],
    "url": "https://github.com/Tzeentchnet/MGSPortableOps",
    "language": "Python",
-   "stars": 2,
+   "stars": 3,
    "created": "2026-11-04",
-   "updated": "2026-11-21",
+   "updated": "2026-12-29",
    "release": null,
    "forkOf": null,
    "featured": null,
@@ -223,23 +230,31 @@
    "type": "recomp",
    "title": "Battlefield: Bad Company 2",
    "subtitle": "Xbox 360 recompilation for PC",
-   "blurb": "Build the Xbox 360 version as a native PC program from your own disc image, with controller support and mouse and keyboard mapped on top. Built on ReXGlue.",
+   "blurb": "Play the Xbox 360 version as a native PC program from your own disc (USA and Korea version), with AMD FSR upscaling and controller or mouse and keyboard. Not every level has been fully tested.",
    "tags": [
     "Xbox 360",
+    "Windows",
     "ReXGlue",
     "Static recompilation"
    ],
    "url": "https://github.com/Tzeentchnet/BFBC2-Recomp",
    "language": "C++",
-   "stars": 7,
+   "stars": 9,
    "created": "2026-12-01",
-   "updated": "2026-12-27",
+   "updated": "2026-12-31",
    "release": {
     "url": "https://github.com/Tzeentchnet/BFBC2-Recomp/releases/latest"
    },
    "forkOf": null,
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/bfbc2-recomp-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Settings menu over a snowy mission"
+    }
+   ]
   },
   {
    "id": "N3-Ninety-Nine-Nights-Recomp",
@@ -295,7 +310,7 @@
    "type": "recomp",
    "title": "Chou Jikuu Yousai Macross",
    "subtitle": "PS2 recompilation for Windows",
-   "blurb": "Build and play the Japanese PS2 game as a native Windows program from your own disc image, with a Vulkan renderer and optional draft English text. This is a research-stage project, and the whole game has not been confirmed to work.",
+   "blurb": "Build and play the Japanese PS2 game as a native Windows program from your own disc image, with an in-game settings menu, FSR upscaling and draft text in nine languages. The whole game has not been confirmed to work.",
    "tags": [
     "PS2",
     "Windows",
@@ -304,15 +319,28 @@
    ],
    "url": "https://github.com/Tzeentchnet/SDF_Macross",
    "language": "Odin",
-   "stars": 7,
+   "stars": 8,
    "created": "2026-11-16",
-   "updated": "2026-12-27",
+   "updated": "2027-01-01",
    "release": {
     "url": "https://github.com/Tzeentchnet/SDF_Macross/releases/latest"
    },
    "forkOf": null,
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/sdf_macross-1.webp",
+     "w": 960,
+     "h": 600,
+     "alt": "Variable fighter on the launch deck"
+    },
+    {
+     "src": "assets/img/sdf_macross-2.webp",
+     "w": 1280,
+     "h": 960,
+     "alt": "Settings menu over the running game"
+    }
+   ]
   },
   {
    "id": "DisneyPrincess-Recomp",
@@ -375,7 +403,7 @@
    "language": "C",
    "stars": 1,
    "created": "2026-12-03",
-   "updated": "2026-12-24",
+   "updated": "2026-12-31",
    "release": {
     "url": "https://github.com/Tzeentchnet/StrawberryRE/releases"
    },
@@ -581,7 +609,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/GRFS-AppleSilicon",
    "language": "Swift",
-   "stars": 0,
+   "stars": 1,
    "created": "2026-11-03",
    "updated": "2026-12-24",
    "release": null,
@@ -620,7 +648,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/psp-recomp",
    "language": "C",
-   "stars": 1,
+   "stars": 2,
    "created": "2026-10-19",
    "updated": "2026-12-28",
    "release": null,
@@ -686,6 +714,48 @@
      "w": 1280,
      "h": 720,
      "alt": "Snowy mountain map with a satellite dish"
+    }
+   ]
+  },
+  {
+   "id": "bf2mc_Blender",
+   "type": "blender",
+   "title": "Battlefield 2: Modern Combat",
+   "subtitle": "Xbox 360 asset importer for Blender",
+   "blurb": "Import levels, vehicles, characters, weapons and animations straight from your own Xbox 360 disc image, with no external tools. Includes all 16 multiplayer maps and the campaign zones.",
+   "tags": [
+    "Blender 5.2",
+    "Xbox 360",
+    "Battlefield"
+   ],
+   "url": "https://github.com/Tzeentchnet/bf2mc_Blender",
+   "language": "Python",
+   "stars": 0,
+   "created": "2027-01-01",
+   "updated": "2027-01-01",
+   "release": {
+    "url": "https://github.com/Tzeentchnet/bf2mc_Blender/releases/latest"
+   },
+   "forkOf": null,
+   "featured": null,
+   "images": [
+    {
+     "src": "assets/img/bf2mc_blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Soldiers and an Abrams tank in a desert town street at dusk"
+    },
+    {
+     "src": "assets/img/bf2mc_blender-2.webp",
+     "w": 1280,
+     "h": 488,
+     "alt": "Helicopters, tanks and a Humvee side by side"
+    },
+    {
+     "src": "assets/img/bf2mc_blender-3.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Hangar and containers on Wake Island"
     }
    ]
   },
@@ -776,7 +846,7 @@
    "type": "blender",
    "title": "Autodesk Softimage",
    "subtitle": "XSI, SCN and EMDL importer for Blender",
-   "blurb": "Import Softimage scenes and models with materials, skeletons, skinning and animation, without needing Softimage installed.",
+   "blurb": "Import Softimage scenes and models with materials, skeletons, skinning and animation, without needing Softimage installed. Support for native scenes varies by Softimage version.",
    "tags": [
     "Blender 5.2",
     "Softimage",
@@ -786,7 +856,7 @@
    "language": "Python",
    "stars": 2,
    "created": "2026-11-16",
-   "updated": "2026-11-21",
+   "updated": "2026-12-31",
    "release": {
     "url": "https://github.com/Tzeentchnet/Blender_XSI/releases/latest"
    },
@@ -795,9 +865,21 @@
    "images": [
     {
      "src": "assets/img/blender_xsi-1.webp",
-     "w": 720,
-     "h": 900,
-     "alt": "Legacy dog model in a pose"
+     "w": 1280,
+     "h": 800,
+     "alt": "Animated character imported into Blender"
+    },
+    {
+     "src": "assets/img/blender_xsi-2.webp",
+     "w": 1280,
+     "h": 385,
+     "alt": "Textured windmill, barn and icebergs"
+    },
+    {
+     "src": "assets/img/blender_xsi-3.webp",
+     "w": 888,
+     "h": 640,
+     "alt": "Character mesh beside its skeleton"
     }
    ]
   },
@@ -806,7 +888,7 @@
    "type": "blender",
    "title": "BlenderLight",
    "subtitle": "LightWave object importer for Blender",
-   "blurb": "Import LightWave LWOB, LWO2 and LWO3 objects with layers, materials, UVs, weight maps and morphs. LWO3 support covers commonly used geometry and material portions.",
+   "blurb": "Import objects from LightWave 4 and later with their layers, materials, procedural textures, UVs, weight maps and morphs. Scene files are not supported.",
    "tags": [
     "Blender 5.2",
     "LightWave",
@@ -816,7 +898,7 @@
    "language": "Python",
    "stars": 0,
    "created": "2026-11-16",
-   "updated": "2026-12-12",
+   "updated": "2026-12-30",
    "release": {
     "url": "https://github.com/Tzeentchnet/BlenderLight/releases/latest"
    },
@@ -825,14 +907,21 @@
     "url": "https://github.com/nangtani/blender-import-lwo"
    },
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/blenderlight-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "Lightwave Importer banner"
+    }
+   ]
   },
   {
    "id": "BlenderMax",
    "type": "blender",
    "title": "BlenderMax",
    "subtitle": "3ds Max scene importer for Blender",
-   "blurb": "Open Autodesk 3ds Max .max files in Blender with geometry, splines, materials, layers and animation, without a 3ds Max installation.",
+   "blurb": "Open Autodesk 3ds Max .max files in Blender with geometry, splines, common modifiers, materials, layers and animation, without a 3ds Max installation.",
    "tags": [
     "Blender 5.2",
     "3ds Max",
@@ -840,9 +929,9 @@
    ],
    "url": "https://github.com/Tzeentchnet/BlenderMax",
    "language": "Python",
-   "stars": 1,
+   "stars": 2,
    "created": "2026-11-16",
-   "updated": "2026-12-05",
+   "updated": "2026-12-31",
    "release": {
     "url": "https://github.com/Tzeentchnet/BlenderMax/releases/latest"
    },
@@ -959,7 +1048,7 @@
    "type": "blender",
    "title": "TexTools",
    "subtitle": "UV and texture tools for Blender",
-   "blurb": "Align, rectify, sort and randomize UV layouts, bake textures, manage texel density and work with Color IDs in Blender 5 and later.",
+   "blurb": "Align, rectify, sort and straighten UV layouts, bake about 40 kinds of maps, pack them into image channels, match texel density and work with Color IDs in Blender 5.",
    "tags": [
     "Blender 5",
     "UV tools",
@@ -967,9 +1056,9 @@
    ],
    "url": "https://github.com/Tzeentchnet/TexTools-Blender",
    "language": "Python",
-   "stars": 1,
+   "stars": 2,
    "created": "2026-05-18",
-   "updated": "2026-05-18",
+   "updated": "2026-12-30",
    "release": {
     "url": "https://github.com/Tzeentchnet/TexTools-Blender/releases/latest"
    },
@@ -978,7 +1067,14 @@
     "url": "https://github.com/franMarz/TexTools-Blender"
    },
    "featured": null,
-   "images": []
+   "images": [
+    {
+     "src": "assets/img/textools-blender-1.webp",
+     "w": 1280,
+     "h": 720,
+     "alt": "TexTools panel beside a UV layout in Blender"
+    }
+   ]
   },
   {
    "id": "BruteForce-Blender",
@@ -1373,7 +1469,7 @@
    "type": "blender",
    "title": "Insomniac Asset IO",
    "subtitle": "Resistance and Ratchet importer for Blender",
-   "blurb": "Import models, materials, animations and levels from Resistance 1 to 3 and Ratchet & Clank Future: Tools of Destruction. Resistance: Burning Skies support is experimental.",
+   "blurb": "Import models, materials, animations and levels with baked lighting from Resistance 1 to 3 and Ratchet & Clank Future: Tools of Destruction. Resistance: Burning Skies support is experimental.",
    "tags": [
     "Blender 5.2",
     "PS3",
@@ -1383,7 +1479,7 @@
    "language": "Python",
    "stars": 0,
    "created": "2026-11-12",
-   "updated": "2026-11-27",
+   "updated": "2026-12-29",
    "release": {
     "url": "https://github.com/Tzeentchnet/Insomniac_Blender/releases/latest"
    },
@@ -1460,7 +1556,7 @@
    "type": "blender",
    "title": "Killzone 2",
    "subtitle": "PS3 asset importer for Blender",
-   "blurb": "Import models, textured maps, rigs and animations from the US retail release, and read reverse-engineered notes on its file formats.",
+   "blurb": "Import models, rigs, animations and textured maps with their lights from the US retail release, and read reverse-engineered notes on its file formats.",
    "tags": [
     "Blender 5.2",
     "PS3",
@@ -1470,7 +1566,7 @@
    "language": "Python",
    "stars": 2,
    "created": "2026-10-25",
-   "updated": "2026-11-15",
+   "updated": "2026-12-29",
    "release": {
     "url": "https://github.com/Tzeentchnet/Killzone2_Blender/releases/latest"
    },
@@ -1933,7 +2029,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/QuakeBlend",
    "language": "Python",
-   "stars": 1,
+   "stars": 2,
    "created": "2026-04-19",
    "updated": "2026-12-28",
    "release": {
@@ -2050,7 +2146,7 @@
    ],
    "url": "https://github.com/Tzeentchnet/STO_Blender",
    "language": "Python",
-   "stars": 3,
+   "stars": 4,
    "created": "2026-11-29",
    "updated": "2026-12-25",
    "release": {
@@ -2087,7 +2183,7 @@
    "language": "JavaScript",
    "stars": 0,
    "created": "2026-12-22",
-   "updated": "2026-12-29",
+   "updated": "2027-01-01",
    "release": {
     "url": "https://github.com/Tzeentchnet/WowExport-Blender/releases/latest"
    },

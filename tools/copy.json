@@ -40,14 +40,16 @@
  "BruteForce": {
   "title": "Brute Force",
   "subtitle": "Xbox recompilation for Windows",
-  "blurb": "Build an early native Windows port of Brute Force from your own North American or European disc image. It renders through Direct3D 11, with experimental Vulkan support.",
+  "blurb": "Build an unfinished native Windows port of Brute Force from your own North American or European disc image. Draws at up to 4K through Direct3D 11 or Vulkan, with an options menu in the game.",
   "tags": [
    "Xbox",
    "Windows",
    "Direct3D 11",
    "Vulkan"
   ],
-  "alts": []
+  "alts": [
+   "In-game options menu with graphics settings"
+  ]
  },
  "g-police-recomp": {
   "title": "G-Police",
@@ -101,13 +103,16 @@
  "BFBC2-Recomp": {
   "title": "Battlefield: Bad Company 2",
   "subtitle": "Xbox 360 recompilation for PC",
-  "blurb": "Build the Xbox 360 version as a native PC program from your own disc image, with controller support and mouse and keyboard mapped on top. Built on ReXGlue.",
+  "blurb": "Play the Xbox 360 version as a native PC program from your own disc (USA and Korea version), with AMD FSR upscaling and controller or mouse and keyboard. Not every level has been fully tested.",
   "tags": [
    "Xbox 360",
+   "Windows",
    "ReXGlue",
    "Static recompilation"
   ],
-  "alts": []
+  "alts": [
+   "Settings menu over a snowy mission"
+  ]
  },
  "Macross-VFX2-Recomp": {
   "title": "Macross VF-X2",
@@ -124,14 +129,17 @@
  "SDF_Macross": {
   "title": "Chou Jikuu Yousai Macross",
   "subtitle": "PS2 recompilation for Windows",
-  "blurb": "Build and play the Japanese PS2 game as a native Windows program from your own disc image, with a Vulkan renderer and optional draft English text. This is a research-stage project, and the whole game has not been confirmed to work.",
+  "blurb": "Build and play the Japanese PS2 game as a native Windows program from your own disc image, with an in-game settings menu, FSR upscaling and draft text in nine languages. The whole game has not been confirmed to work.",
   "tags": [
    "PS2",
    "Windows",
    "Vulkan",
    "Static recompilation"
   ],
-  "alts": []
+  "alts": [
+   "Variable fighter on the launch deck",
+   "Settings menu over the running game"
+  ]
  },
  "DisneyPrincess-Recomp": {
   "title": "Disney Princess: Enchanted Journey",
@@ -320,31 +328,35 @@
  "Blender_XSI": {
   "title": "Autodesk Softimage",
   "subtitle": "XSI, SCN and EMDL importer for Blender",
-  "blurb": "Import Softimage scenes and models with materials, skeletons, skinning and animation, without needing Softimage installed.",
+  "blurb": "Import Softimage scenes and models with materials, skeletons, skinning and animation, without needing Softimage installed. Support for native scenes varies by Softimage version.",
   "tags": [
    "Blender 5.2",
    "Softimage",
    "dotXSI"
   ],
   "alts": [
-   "Legacy dog model in a pose"
+   "Animated character imported into Blender",
+   "Textured windmill, barn and icebergs",
+   "Character mesh beside its skeleton"
   ]
  },
  "BlenderLight": {
   "title": "BlenderLight",
   "subtitle": "LightWave object importer for Blender",
-  "blurb": "Import LightWave LWOB, LWO2 and LWO3 objects with layers, materials, UVs, weight maps and morphs. LWO3 support covers commonly used geometry and material portions.",
+  "blurb": "Import objects from LightWave 4 and later with their layers, materials, procedural textures, UVs, weight maps and morphs. Scene files are not supported.",
   "tags": [
    "Blender 5.2",
    "LightWave",
    "NumPy"
   ],
-  "alts": []
+  "alts": [
+   "Lightwave Importer banner"
+  ]
  },
  "BlenderMax": {
   "title": "BlenderMax",
   "subtitle": "3ds Max scene importer for Blender",
-  "blurb": "Open Autodesk 3ds Max .max files in Blender with geometry, splines, materials, layers and animation, without a 3ds Max installation.",
+  "blurb": "Open Autodesk 3ds Max .max files in Blender with geometry, splines, common modifiers, materials, layers and animation, without a 3ds Max installation.",
   "tags": [
    "Blender 5.2",
    "3ds Max",
@@ -379,13 +391,15 @@
  "TexTools-Blender": {
   "title": "TexTools",
   "subtitle": "UV and texture tools for Blender",
-  "blurb": "Align, rectify, sort and randomize UV layouts, bake textures, manage texel density and work with Color IDs in Blender 5 and later.",
+  "blurb": "Align, rectify, sort and straighten UV layouts, bake about 40 kinds of maps, pack them into image channels, match texel density and work with Color IDs in Blender 5.",
   "tags": [
    "Blender 5",
    "UV tools",
    "Texture baking"
   ],
-  "alts": []
+  "alts": [
+   "TexTools panel beside a UV layout in Blender"
+  ]
  },
  "BruteForce-Blender": {
   "title": "Brute Force",
@@ -513,7 +527,7 @@
  "Insomniac_Blender": {
   "title": "Insomniac Asset IO",
   "subtitle": "Resistance and Ratchet importer for Blender",
-  "blurb": "Import models, materials, animations and levels from Resistance 1 to 3 and Ratchet & Clank Future: Tools of Destruction. Resistance: Burning Skies support is experimental.",
+  "blurb": "Import models, materials, animations and levels with baked lighting from Resistance 1 to 3 and Ratchet & Clank Future: Tools of Destruction. Resistance: Burning Skies support is experimental.",
   "tags": [
    "Blender 5.2",
    "PS3",
@@ -549,7 +563,7 @@
  "Killzone2_Blender": {
   "title": "Killzone 2",
   "subtitle": "PS3 asset importer for Blender",
-  "blurb": "Import models, textured maps, rigs and animations from the US retail release, and read reverse-engineered notes on its file formats.",
+  "blurb": "Import models, rigs, animations and textured maps with their lights from the US retail release, and read reverse-engineered notes on its file formats.",
   "tags": [
    "Blender 5.2",
    "PS3",
@@ -982,6 +996,21 @@
   "alts": [
    "Imported Valley map with buildings below a rocky hillside",
    "Imported soldiers and vehicles"
+  ]
+ },
+ "bf2mc_Blender": {
+  "title": "Battlefield 2: Modern Combat",
+  "subtitle": "Xbox 360 asset importer for Blender",
+  "blurb": "Import levels, vehicles, characters, weapons and animations straight from your own Xbox 360 disc image, with no external tools. Includes all 16 multiplayer maps and the campaign zones.",
+  "tags": [
+   "Blender 5.2",
+   "Xbox 360",
+   "Battlefield"
+  ],
+  "alts": [
+   "Soldiers and an Abrams tank in a desert town street at dusk",
+   "Helicopters, tanks and a Humvee side by side",
+   "Hangar and containers on Wake Island"
   ]
  }
 }
